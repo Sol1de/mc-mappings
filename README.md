@@ -17,7 +17,7 @@ assert_eq!((m.runtime_name, m.descriptor.as_str(), m.is_static), ("method_1551",
 
 ## Coverage
 
-`data/minecraft-v1.json` (`schema_version` 2, `data_version` 2) covers the
+`data/minecraft-v1.json` (`schema_version` 2, `data_version` 3) covers the
 [catalog](spec/catalog.md) on every target configuration: 77 classes, 89 fields and 175 methods in
 1.21, 79 classes, 89 fields and 177 methods in 1.21.11 (some packet symbols exist in one version
 only).

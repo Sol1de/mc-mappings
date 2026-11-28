@@ -61,13 +61,13 @@ fn audit_passes_on_every_target_configuration() {
         assert!(c.complete);
         // Some packet symbols exist in one of the two versions only (spec/catalog.md).
         let expected = if v == "1.21" {
-            [77, 89, 175]
+            [77, 90, 175]
         } else {
-            [79, 89, 177]
+            [79, 90, 177]
         };
         assert_eq!([c.classes, c.fields, c.methods], expected);
     }
-    assert_eq!(report.required, [79, 89, 185]);
+    assert_eq!(report.required, [79, 90, 185]);
 }
 
 #[test]
