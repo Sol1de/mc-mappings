@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "data_version": 2,
+  "data_version": 3,
   "catalog": {
     "classes": [
       "minecraft.client",
@@ -141,6 +141,7 @@
       "minecraft.attribute_map.attributes",
       "minecraft.key_mapping.click_count",
       "minecraft.key_mapping.key",
+      "minecraft.key_mapping.down",
       "minecraft.input_constants_type.mouse",
       "minecraft.options.key_attack",
       "minecraft.options.key_use",
@@ -1436,6 +1437,16 @@
           "type": {
             "kind": "class",
             "id": "minecraft.input_constants_key"
+          }
+        },
+        {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "field_1653",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
           }
         },
         {
@@ -4938,6 +4949,16 @@
           }
         },
         {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "isDown",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          }
+        },
+        {
           "id": "minecraft.input_constants_type.mouse",
           "owner": "minecraft.input_constants_type",
           "runtime_name": "MOUSE",
@@ -8437,6 +8458,16 @@
           }
         },
         {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "g",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          }
+        },
+        {
           "id": "minecraft.input_constants_type.mouse",
           "owner": "minecraft.input_constants_type",
           "runtime_name": "c",
@@ -11928,6 +11959,16 @@
           }
         },
         {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "field_1653",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          }
+        },
+        {
           "id": "minecraft.input_constants_type.mouse",
           "owner": "minecraft.input_constants_type",
           "runtime_name": "field_1672",
@@ -15393,6 +15434,16 @@
           }
         },
         {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "isDown",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          }
+        },
+        {
           "id": "minecraft.input_constants_type.mouse",
           "owner": "minecraft.input_constants_type",
           "runtime_name": "MOUSE",
@@ -18855,6 +18906,16 @@
           "type": {
             "kind": "class",
             "id": "minecraft.input_constants_key"
+          }
+        },
+        {
+          "id": "minecraft.key_mapping.down",
+          "owner": "minecraft.key_mapping",
+          "runtime_name": "p",
+          "static": false,
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
           }
         },
         {

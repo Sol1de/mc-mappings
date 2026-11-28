@@ -1,6 +1,6 @@
 # Minecraft v1 symbol catalog
 
-`data_version` 2 of the [bundled tables](../data/README.md) declares the symbols below: those
+`data_version` 3 of the [bundled tables](../data/README.md) declares the symbols below: those
 required by the mc-bridge API v1 catalog (`mc_bridge/spec/api-v1.md`, appendix), operation by
 operation. Every [target configuration](configurations.md) resolves all the symbols of its
 Minecraft version; no configuration has partial support.
@@ -13,9 +13,9 @@ meaning. Every identifier of `data_version` 1 (19 classes, 13 fields, 36 methods
 
 | | Classes | Fields | Methods |
 | --- | --- | --- | --- |
-| Catalog | 79 | 89 | 185 |
-| Minecraft 1.21 | 77 | 89 | 175 |
-| Minecraft 1.21.11 | 79 | 89 | 177 |
+| Catalog | 79 | 90 | 185 |
+| Minecraft 1.21 | 77 | 90 | 175 |
+| Minecraft 1.21.11 | 79 | 90 | 177 |
 
 A member identifier is its class identifier, a dot and the name below
 (`minecraft.entity` + `get_id` → `minecraft.entity.get_id`). ¹ exists in 1.21 only, ² in
@@ -83,7 +83,7 @@ A member identifier is its class identifier, a dot and the name below
 | `minecraft.attribute_instance` | — | `get_attribute`, `get_base_value`, `get_value`, `set_base_value` |
 | `minecraft.client_packet_listener` | — | `get_online_players`, `send_chat`, `send_command`, `send`, `handle_set_entity_motion`, `handle_teleport_entity`, `handle_move_entity`, `handle_entity_position_sync` ² |
 | `minecraft.player_info` | — | `get_profile`, `get_latency`, `get_game_mode`, `get_tab_list_display_name` |
-| `minecraft.key_mapping` | `click_count`, `key` | `is_down`, `set_down` |
+| `minecraft.key_mapping` | `click_count`, `down`, `key` | `is_down`, `set_down` |
 | `minecraft.input_constants_key` | — | `get_value`, `get_type` |
 | `minecraft.input_constants_type` | `mouse` | — |
 | `minecraft.window` | — | `get_window` |

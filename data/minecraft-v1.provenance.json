@@ -1,6 +1,6 @@
 {
-  "catalog_sha256": "31d8bd773ee7165647032d8f90e2363ee046a2d41783194306c2981107a740b6",
-  "data_version": 2,
+  "catalog_sha256": "25db5bf2a9086333a282b17e46ed83d2e8822306264a02bd367a79cd95ace0e6",
+  "data_version": 3,
   "generator": "mc_mappings_generator 0.1.0",
   "inputs": [
     {
@@ -63,9 +63,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "4a59771fce3439436515cc52b3cc685f18c197bb8e73fadd3b29072267a54e3a",
-            "size": 42184,
-            "url": "https://piston-meta.mojang.com/v1/packages/812ee7fdfdf648bb872f7a1dca33718de4e786b4/1.21.11.json"
+            "sha256": "834577b3e628e9f073426c0fc6692640bc138b86b855c610d7a16cbf3edde1f2",
+            "size": 42248,
+            "url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json"
           },
           {
             "id": "mojang.client",
@@ -108,7 +108,7 @@
           "warnings": 0
         }
       },
-      "sha256": "35696904407639bbbdc1f33d468fdeec5b1f59d4bb13ad6619956a5051e3fcfd"
+      "sha256": "4c14337a4a173128e59284335953a5d9d86e6ec64ce2d1e14e44465236475364"
     },
     {
       "configuration": {
@@ -160,9 +160,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "4a59771fce3439436515cc52b3cc685f18c197bb8e73fadd3b29072267a54e3a",
-            "size": 42184,
-            "url": "https://piston-meta.mojang.com/v1/packages/812ee7fdfdf648bb872f7a1dca33718de4e786b4/1.21.11.json"
+            "sha256": "834577b3e628e9f073426c0fc6692640bc138b86b855c610d7a16cbf3edde1f2",
+            "size": 42248,
+            "url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json"
           },
           {
             "id": "mojang.client",
@@ -205,7 +205,7 @@
           "warnings": 0
         }
       },
-      "sha256": "19911eb9d1d07f8b4249966e32ce45cf3d6790a10c98f659eaa1871689021b25"
+      "sha256": "725f45d1db3dbcf4aff44b5f699530747b29556dc799caa05bd2610fff029585"
     },
     {
       "configuration": {
@@ -232,9 +232,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "4a59771fce3439436515cc52b3cc685f18c197bb8e73fadd3b29072267a54e3a",
-            "size": 42184,
-            "url": "https://piston-meta.mojang.com/v1/packages/812ee7fdfdf648bb872f7a1dca33718de4e786b4/1.21.11.json"
+            "sha256": "834577b3e628e9f073426c0fc6692640bc138b86b855c610d7a16cbf3edde1f2",
+            "size": 42248,
+            "url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json"
           },
           {
             "id": "mojang.client",
@@ -277,7 +277,7 @@
           "warnings": 0
         }
       },
-      "sha256": "7db4fb724d7f5f8fb699221485a49ac3ea943563307716ea3ada24622c1e8d4c"
+      "sha256": "1d1e89d8e4229c48def24b623be3425c626a1ca2e517ee7517ca2f4271203787"
     },
     {
       "configuration": {
@@ -304,9 +304,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "4a59771fce3439436515cc52b3cc685f18c197bb8e73fadd3b29072267a54e3a",
-            "size": 42184,
-            "url": "https://piston-meta.mojang.com/v1/packages/812ee7fdfdf648bb872f7a1dca33718de4e786b4/1.21.11.json"
+            "sha256": "834577b3e628e9f073426c0fc6692640bc138b86b855c610d7a16cbf3edde1f2",
+            "size": 42248,
+            "url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json"
           },
           {
             "id": "mojang.client",
@@ -349,7 +349,7 @@
           "warnings": 0
         }
       },
-      "sha256": "3b5baf22275e45982e42c5723906b41ee1010802019faaada40b3b81ba4ed32a"
+      "sha256": "4d9ff4ef164f173b171f2298228aa9e0fc7b785469e6caadeb2972f8284bfdcf"
     },
     {
       "configuration": {
@@ -375,9 +375,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "4a59771fce3439436515cc52b3cc685f18c197bb8e73fadd3b29072267a54e3a",
-            "size": 42184,
-            "url": "https://piston-meta.mojang.com/v1/packages/812ee7fdfdf648bb872f7a1dca33718de4e786b4/1.21.11.json"
+            "sha256": "834577b3e628e9f073426c0fc6692640bc138b86b855c610d7a16cbf3edde1f2",
+            "size": 42248,
+            "url": "https://piston-meta.mojang.com/v1/packages/956b9b8bbce1d125e058b3f9a813f3fd448f1793/1.21.11.json"
           },
           {
             "id": "mojang.client",
@@ -413,7 +413,7 @@
           "warnings": 0
         }
       },
-      "sha256": "7bef9669d9e3e6c7ef12711cb119b6d516b288750bafbe0e662d2586bdb53164"
+      "sha256": "f6a9f37a555f397acf4499e8adba09ba0919bb80581afff466476d70e12a9088"
     },
     {
       "configuration": {
@@ -476,9 +476,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "07bf3e965654a12356229a70a0330317b6e021cdcebf8cf4295c299b0bf511ba",
-            "size": 38401,
-            "url": "https://piston-meta.mojang.com/v1/packages/4fc7dfb1d245736485d1f0e9c7a41c0273ad8638/1.21.json"
+            "sha256": "4277a8cc8a839dd195b227208e0539e5b7c516ea17c21da7696709186ce47697",
+            "size": 38465,
+            "url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json"
           },
           {
             "id": "mojang.client",
@@ -521,7 +521,7 @@
           "warnings": 0
         }
       },
-      "sha256": "1e8a8ccb49d451c8fc9abb2d8e98200312ee5362e2fb8f7c344e8a8eb5621f81"
+      "sha256": "07f61f0c4cf4ef34bfbd0852c3598160fe24f7a083beaef99e95ad7bf3aa9880"
     },
     {
       "configuration": {
@@ -573,9 +573,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "07bf3e965654a12356229a70a0330317b6e021cdcebf8cf4295c299b0bf511ba",
-            "size": 38401,
-            "url": "https://piston-meta.mojang.com/v1/packages/4fc7dfb1d245736485d1f0e9c7a41c0273ad8638/1.21.json"
+            "sha256": "4277a8cc8a839dd195b227208e0539e5b7c516ea17c21da7696709186ce47697",
+            "size": 38465,
+            "url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json"
           },
           {
             "id": "mojang.client",
@@ -618,7 +618,7 @@
           "warnings": 0
         }
       },
-      "sha256": "e21bd36099d48207efc4e1fa369fe02931e44caf66d2183ef56bb2a0103e8bad"
+      "sha256": "38c258b5dec1c668361243cae120a12255c6bb0217a64f07ff865de22dd99596"
     },
     {
       "configuration": {
@@ -645,9 +645,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "07bf3e965654a12356229a70a0330317b6e021cdcebf8cf4295c299b0bf511ba",
-            "size": 38401,
-            "url": "https://piston-meta.mojang.com/v1/packages/4fc7dfb1d245736485d1f0e9c7a41c0273ad8638/1.21.json"
+            "sha256": "4277a8cc8a839dd195b227208e0539e5b7c516ea17c21da7696709186ce47697",
+            "size": 38465,
+            "url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json"
           },
           {
             "id": "mojang.client",
@@ -690,7 +690,7 @@
           "warnings": 0
         }
       },
-      "sha256": "8ba4dcc7d5c84cb2f12249e34e38f6ea166f8bed2646b5b3deaaabb7f67e7416"
+      "sha256": "ae406007f36a0f5f0c2984cdfbb4910bea044e1ff407c73c096acc6a2f76c233"
     },
     {
       "configuration": {
@@ -717,9 +717,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "07bf3e965654a12356229a70a0330317b6e021cdcebf8cf4295c299b0bf511ba",
-            "size": 38401,
-            "url": "https://piston-meta.mojang.com/v1/packages/4fc7dfb1d245736485d1f0e9c7a41c0273ad8638/1.21.json"
+            "sha256": "4277a8cc8a839dd195b227208e0539e5b7c516ea17c21da7696709186ce47697",
+            "size": 38465,
+            "url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json"
           },
           {
             "id": "mojang.client",
@@ -762,7 +762,7 @@
           "warnings": 0
         }
       },
-      "sha256": "f3c61fdaf759627b26008030d32f4bce1ca6575591e50cbae3c0b17efc07618f"
+      "sha256": "b80633accd36aa92d2093e0d94dfbf6c9cbb28e72a59e3ee996b692bcdaf7869"
     },
     {
       "configuration": {
@@ -788,9 +788,9 @@
           {
             "id": "mojang.version",
             "license": "Mojang",
-            "sha256": "07bf3e965654a12356229a70a0330317b6e021cdcebf8cf4295c299b0bf511ba",
-            "size": 38401,
-            "url": "https://piston-meta.mojang.com/v1/packages/4fc7dfb1d245736485d1f0e9c7a41c0273ad8638/1.21.json"
+            "sha256": "4277a8cc8a839dd195b227208e0539e5b7c516ea17c21da7696709186ce47697",
+            "size": 38465,
+            "url": "https://piston-meta.mojang.com/v1/packages/f773a8163c8b7b47c7b7c15fc8ff02ccfadf87b8/1.21.json"
           },
           {
             "id": "mojang.client",
@@ -826,7 +826,7 @@
           "warnings": 0
         }
       },
-      "sha256": "bac9822edad639481d22748a2db94b72bf7127b3d83e6e563a71d03e85c6f256"
+      "sha256": "9c35fb2c8cdb5775a9f40b9438161e08dc6d3408abb25de42e3977d00925194a"
     }
   ]
 }
