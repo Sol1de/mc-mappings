@@ -17,11 +17,12 @@ assert_eq!((m.runtime_name, m.descriptor.as_str(), m.is_static), ("method_1551",
 
 ## Coverage
 
-`data/minecraft-v1.json` (`schema_version` 2, `data_version` 4) covers the
+`data/minecraft-v1.json` (`schema_version` 2, `data_version` 5) covers the
 [catalog](spec/catalog.md) on every target configuration: 77 classes, 90 fields and 175 methods in
-1.21, 79 / 90 / 177 in 1.21.11, 51 / 70 / 87 in 1.8.9, 51 / 70 / 86 in 1.8 and 45 / 67 / 60 in
+1.21, 79 / 90 / 177 in 1.21.11, 59 / 97 / 106 in 1.8.9, 59 / 97 / 105 in 1.8 and 53 / 98 / 78 in
 1.7.10. A symbol missing from a version (some packet symbols between 1.21 and 1.21.11; in 1.7.10 to
-1.8.9, every symbol without an MCP equivalent) resolves to `ResolveError::AbsentInVersion`.
+1.8.9, every symbol without an MCP equivalent; in 1.21 and 1.21.11, the MCP fields and helpers
+declared for 1.7.10 to 1.8.9 only) resolves to `ResolveError::AbsentInVersion`.
 
 | Minecraft | Launcher | Loader | Runtime names (verified) |
 | --- | --- | --- | --- |

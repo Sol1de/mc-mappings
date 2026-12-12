@@ -76,15 +76,15 @@ fn audit_passes_on_every_target_configuration() {
         assert!(c.complete);
         // Symbols exist in some versions only (spec/catalog.md).
         let expected = match v {
-            "1.7.10" => [45, 67, 60],
-            "1.8" => [51, 70, 86],
-            "1.8.9" => [51, 70, 87],
+            "1.7.10" => [53, 98, 78],
+            "1.8" => [59, 97, 105],
+            "1.8.9" => [59, 97, 106],
             "1.21" => [77, 90, 175],
             _ => [79, 90, 177],
         };
         assert_eq!([c.classes, c.fields, c.methods], expected);
     }
-    assert_eq!(report.required, [79, 90, 185]);
+    assert_eq!(report.required, [87, 121, 205]);
 }
 
 #[test]
@@ -101,6 +101,11 @@ fn version_dependent_symbols() {
         older.ends_with("FZ)D") && newer.ends_with("FZ)F"),
         "{older} {newer}"
     );
+    // MCP fields where Mojang names have accessors, with a version-specific type.
+    let pos = "minecraft.entity.pos_x";
+    assert!(field(&d, "1.8.9", Launcher::Lunar, Loader::None, pos).ends_with(".posX:D"));
+    let side = "minecraft.hit_result.side_hit";
+    assert!(field(&d, "1.7.10", Launcher::Standard, Loader::Forge, side).ends_with(":I"));
     // Symbols that exist in some versions only: every such symbol resolves on the
     // configurations of its versions and is reported absent on the others.
     let (mut old, mut new) = (0, 0);
@@ -131,8 +136,8 @@ fn version_dependent_symbols() {
         }
     }
     assert_eq!((old, new), (8, 12), "8 methods; 2 classes and 10 methods");
-    // Every symbol of the catalog exists in 1.21 and 1.21.11, not all of them in 1.7.10 to 1.8.9.
-    assert_eq!(d.catalog.scoped.len(), 182);
+    // Most symbols exist in 1.21 and 1.21.11 only; MCP fields and helpers in 1.7.10 to 1.8.9 only.
+    assert_eq!(d.catalog.scoped.len(), 240);
 }
 
 #[test]

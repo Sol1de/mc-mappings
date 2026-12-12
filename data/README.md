@@ -1,12 +1,12 @@
 # Generated tables
 
 `minecraft-v1.json` is a dataset in the [table format](../spec/table-format.md)
-(`schema_version` 2, `data_version` 4) for the seventeen [target configurations](../spec/configurations.md):
+(`schema_version` 2, `data_version` 5) for the seventeen [target configurations](../spec/configurations.md):
 Minecraft 1.21 and 1.21.11 × standard Vanilla/Fabric/Forge, Lunar and Lunar + Fabric; Minecraft
 1.7.10, 1.8 and 1.8.9 × standard Vanilla/Forge; Lunar 1.8.9.
 
 It is produced by `mc_mappings_generator` (repository `mc_mappings_generator`,
-`consumers/mc_mappings/build-dataset.sh OUT 3`) from the Minecraft v1 catalog
+`consumers/mc_mappings/build-dataset.sh OUT 5`) from the Minecraft v1 catalog
 (`consumers/mc_mappings/catalog-v1.json` there), listed in [spec/catalog.md](../spec/catalog.md).
 Load it with `Dataset::minecraft_v1()`; check it with `cargo run --example audit`.
 Every catalog symbol is resolved and verified in every configuration of the Minecraft versions it
