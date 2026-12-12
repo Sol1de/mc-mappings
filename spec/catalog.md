@@ -1,13 +1,13 @@
 # Minecraft v1 symbol catalog
 
-`data_version` 3 of the [bundled tables](../data/README.md) declares the symbols below: those
+`data_version` 4 of the [bundled tables](../data/README.md) declares the symbols below: those
 required by the mc-bridge API v1 catalog (`mc_bridge/spec/api-v1.md`, appendix), operation by
 operation. Every [target configuration](configurations.md) resolves all the symbols of its
 Minecraft version; no configuration has partial support.
 
 The list is maintained as the `mc_mappings_generator` input
-`consumers/mc_mappings/catalog-v1.json`, which names each symbol by its Mojang name and its
-semantic types. Adding, removing or renaming a symbol means editing that file, regenerating the
+`consumers/mc_mappings/catalog-v1.json`, which names each symbol by its Mojang name (1.21,
+1.21.11), its MCP name (1.7.10, 1.8, 1.8.9) and its semantic types. Adding, removing or renaming a symbol means editing that file, regenerating the
 tables and publishing a new `data_version`; published identifiers are never reused for another
 meaning. Every identifier of `data_version` 1 (19 classes, 13 fields, 36 methods) is kept.
 
@@ -16,6 +16,9 @@ meaning. Every identifier of `data_version` 1 (19 classes, 13 fields, 36 methods
 | Catalog | 79 | 90 | 185 |
 | Minecraft 1.21 | 77 | 90 | 175 |
 | Minecraft 1.21.11 | 79 | 90 | 177 |
+| Minecraft 1.8.9 | 51 | 70 | 87 |
+| Minecraft 1.8 | 51 | 70 | 86 |
+| Minecraft 1.7.10 | 45 | 67 | 60 |
 
 A member identifier is its class identifier, a dot and the name below
 (`minecraft.entity` + `get_id` → `minecraft.entity.get_id`). ¹ exists in 1.21 only, ² in
@@ -107,3 +110,70 @@ Identifiers are stable across provider renames: `minecraft.resource_location` is
 `ResourceLocation` in 1.21 and `Identifier` in 1.21.11, and `minecraft.resource_key.location` is
 `location()` then `identifier()`. Mojang restructured the entity-motion and teleport packets
 between the two versions: their content is read through version-scoped symbols.
+
+## 1.7.10, 1.8 and 1.8.9
+
+These versions have no Mojang mappings. A symbol exists there only when MCP has a member with the
+same meaning; it is matched by MCP name and declares its own types where they differ (for
+example `minecraft.key_mapping.key` is the `int` key code, `minecraft.mob_effect_instance.get_effect`
+the `int` potion id, `minecraft.living_entity.get_item_by_slot` takes an `int` slot,
+`minecraft.multi_player_game_mode.handle_inventory_mouse_click` takes an `int` click mode and
+returns the item stack). Every other symbol is absent (`catalog.scoped`), including whole concepts
+that did not exist yet (`ClickType`, `InteractionHand`, `ResourceKey`, `Holder`, the camera,
+option instances, voxel shapes) and values that are fields rather than accessors in MCP (entity
+position, hit result content). The list below gives the symbols that exist; ⁴ from 1.8 only,
+⁵ in 1.8.9 only. Per-version names and types are in the catalog file.
+
+| Class | MCP class | Fields | Methods |
+| --- | --- | --- | --- |
+| `minecraft.client` | `Minecraft` | `player`, `level`, `game_mode`, `game_renderer`, `hit_result`, `options`, `screen`, `right_click_delay`, `miss_time`, `timer`, `mouse_handler` | `get_instance`, `get_user`, `tick`, `get_connection` |
+| `minecraft.blockable_event_loop` ⁴ | `IThreadListener` | — | `execute` ⁴, `is_same_thread` ⁴ |
+| `minecraft.user` | `Session` | — | `get_name` |
+| `minecraft.entity` | `Entity` | `xo`, `yo`, `zo`, `tick_count`, `y_rot`, `x_rot`, `y_rot_o`, `x_rot_o`, `fall_distance` | `get_id`, `get_uuid`, `set_delta_movement`, `is_alive`, `get_bounding_box` ⁴, `get_eye_height`, `is_shift_key_down`, `is_sprinting`, `is_invisible`, `get_custom_name` ⁴, `set_pos` |
+| `minecraft.living_entity` | `EntityLivingBase` | `hurt_time` | `get_health`, `get_max_health`, `get_item_by_slot`, `get_absorption_amount`, `get_main_hand_item`, `get_active_effects`, `get_attributes`, `swing` |
+| `minecraft.player` | `EntityPlayer` | `container_menu` | `get_game_profile`, `get_food_data` |
+| `minecraft.local_player` | `EntityPlayerSP` (1.7.10: `EntityClientPlayerMP`) | — | `send_position`, `set_sprinting` ⁴, `respawn` |
+| `minecraft.inventory` | `InventoryPlayer` | `selected` | `get_item`, `get_container_size` |
+| `minecraft.item_stack` | `ItemStack` | — | `get_item`, `get_damage_value`, `get_max_damage` |
+| `minecraft.item` | `Item` | — | `get_description_id` |
+| `minecraft.level` | `World` | — | `get_block_state` ⁴ |
+| `minecraft.client_level` | `WorldClient` | — | `entities_for_rendering`, `get_entity` |
+| `minecraft.resource_location` | `ResourceLocation` | — | — |
+| `minecraft.vec3` | `Vec3` | `x`, `y`, `z` | `new` |
+| `minecraft.multi_player_game_mode` | `PlayerControllerMP` | `destroy_progress` | `handle_inventory_mouse_click`, `get_player_mode` ⁴, `is_destroying` ⁵, `attack`, `use_item`, `use_item_on` ⁴, `release_using_item`, `interact`, `start_destroy_block` ⁴, `continue_destroy_block` ⁴, `stop_destroy_block` |
+| `minecraft.abstract_container_menu` | `Container` | `container_id`, `slots` | — |
+| `minecraft.aabb` | `AxisAlignedBB` | `min_x`, `min_y`, `min_z`, `max_x`, `max_y`, `max_z` | — |
+| `minecraft.component` | `IChatComponent` | — | `get_string` |
+| `minecraft.food_data` | `FoodStats` | — | `get_food_level`, `get_saturation_level` |
+| `minecraft.game_type` | `WorldSettings$GameType` | `survival`, `creative`, `adventure`, `spectator` ⁴ | — |
+| `minecraft.abilities` | `PlayerCapabilities` | `flying`, `mayfly`, `instabuild` | — |
+| `minecraft.game_renderer` | `EntityRenderer` | — | `pick`, `get_fov` |
+| `minecraft.hit_result` | `MovingObjectPosition` | — | — |
+| `minecraft.hit_result_type` | `MovingObjectPosition$MovingObjectType` | `miss`, `block`, `entity` | — |
+| `minecraft.block_pos` ⁴ | `BlockPos` | — | `new` ⁴, `get_x` ⁴, `get_y` ⁴, `get_z` ⁴ |
+| `minecraft.direction` | `EnumFacing` | — | `get_3d_data_value` ⁴, `from_3d_data_value` |
+| `minecraft.vec3i` ⁴ | `Vec3i` | — | — |
+| `minecraft.block_state` ⁴ | `IBlockState` | — | `get_block` ⁴ |
+| `minecraft.block_state_base` ⁴ | `BlockStateBase` | — | — |
+| `minecraft.block_getter` | `IBlockAccess` | — | — |
+| `minecraft.block` | `Block` | — | `get_description_id` |
+| `minecraft.options` | `GameSettings` | `key_attack`, `key_use`, `key_up`, `key_down`, `key_left`, `key_right`, `key_jump`, `key_shift`, `key_sprint`, `key_drop`, `key_hotbar_slots` | — |
+| `minecraft.screen` | `GuiScreen` | — | — |
+| `minecraft.chat_screen` | `GuiChat` | — | — |
+| `minecraft.inventory_screen` | `GuiInventory` | — | — |
+| `minecraft.creative_mode_inventory_screen` | `GuiContainerCreative` | — | — |
+| `minecraft.abstract_container_screen` | `GuiContainer` | — | — |
+| `minecraft.slot` | `Slot` | — | `get_item` |
+| `minecraft.mob_effect_instance` | `PotionEffect` | — | `get_effect`, `get_amplifier`, `get_duration` |
+| `minecraft.attribute_map` | `BaseAttributeMap` | `attributes` | — |
+| `minecraft.attribute_instance` | `IAttributeInstance` | — | `get_base_value`, `get_value`, `set_base_value` |
+| `minecraft.client_packet_listener` | `NetHandlerPlayClient` | — | `get_online_players` ⁴, `send`, `handle_set_entity_motion`, `handle_teleport_entity`, `handle_move_entity` |
+| `minecraft.player_info` ⁴ | `NetworkPlayerInfo` | — | `get_profile` ⁴, `get_latency` ⁴, `get_game_mode` ⁴, `get_tab_list_display_name` ⁴ |
+| `minecraft.key_mapping` | `KeyBinding` | `click_count`, `key`, `down` | `is_down` |
+| `minecraft.delta_tracker_timer` | `Timer` | — | — |
+| `minecraft.mouse_handler` | `MouseHelper` | `accumulated_dx`, `accumulated_dy` | — |
+| `minecraft.packet` | `Packet` | — | — |
+| `minecraft.set_entity_motion_packet` | `S12PacketEntityVelocity` | — | `get_id` ⁴ |
+| `minecraft.teleport_entity_packet` | `S18PacketEntityTeleport` | — | `get_id` ⁴, `is_on_ground` ⁴ |
+| `minecraft.move_entity_packet` | `S14PacketEntity` | — | `get_entity` ⁴, `is_on_ground` ⁴ |
+| `minecraft.move_player_packet` | `C03PacketPlayer` | `x`, `y`, `z`, `y_rot`, `x_rot`, `on_ground` ⁴, `has_pos` ⁴, `has_rot` | — |

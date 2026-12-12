@@ -69,7 +69,10 @@ impl Dataset {
         )?;
         let in_scope = |version: &String| {
             require(
-                matches!(version.as_str(), "1.21" | "1.21.11"),
+                matches!(
+                    version.as_str(),
+                    "1.7.10" | "1.8" | "1.8.9" | "1.21" | "1.21.11"
+                ),
                 "stored minecraft_version must be canonical and within the approved scope",
             )
         };

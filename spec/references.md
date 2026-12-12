@@ -40,3 +40,13 @@ configuration (scores 1.0 for classes and members): Mojang names without a loade
 names with Fabric. The Lunar module without a loader therefore differs from standard Vanilla.
 A Lunar update that changes these names is fixed by regenerating the tables and publishing a new
 `data_version`, as described in the [scope](README.md#resolution-and-data).
+
+## Builds used for the 1.7.10, 1.8 and 1.8.9 tables
+
+Added in `data_version` 4; hashes and licences per input are in `data/minecraft-v1.provenance.json`.
+
+| Configuration | Builds |
+| --- | --- |
+| Standard Vanilla | Mojang client jars; MCP `mcp-<version>-srg` and `mcp_stable` 12-1.7.10, 18-1.8, 22-1.8.9 |
+| Standard Forge | 1.7.10-10.13.4.1614, 1.8-11.14.4.1563, 1.8.9-11.15.1.2318 (runtime namespace: SRG) |
+| Lunar 1.8.9 | `genesis-0.1.0-SNAPSHOT-all.jar` checksum `5ca73dd7`, `lunar.jar` `e6a54974`, `lunar-platform-mappings-v1_8.jar` `3b7dc6c0`; runtime namespace detected as MCP (scores 1.0) |

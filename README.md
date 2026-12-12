@@ -17,10 +17,11 @@ assert_eq!((m.runtime_name, m.descriptor.as_str(), m.is_static), ("method_1551",
 
 ## Coverage
 
-`data/minecraft-v1.json` (`schema_version` 2, `data_version` 3) covers the
-[catalog](spec/catalog.md) on every target configuration: 77 classes, 89 fields and 175 methods in
-1.21, 79 classes, 89 fields and 177 methods in 1.21.11 (some packet symbols exist in one version
-only).
+`data/minecraft-v1.json` (`schema_version` 2, `data_version` 4) covers the
+[catalog](spec/catalog.md) on every target configuration: 77 classes, 90 fields and 175 methods in
+1.21, 79 / 90 / 177 in 1.21.11, 51 / 70 / 87 in 1.8.9, 51 / 70 / 86 in 1.8 and 45 / 67 / 60 in
+1.7.10. A symbol missing from a version (some packet symbols between 1.21 and 1.21.11; in 1.7.10 to
+1.8.9, every symbol without an MCP equivalent) resolves to `ResolveError::AbsentInVersion`.
 
 | Minecraft | Launcher | Loader | Runtime names (verified) |
 | --- | --- | --- | --- |
@@ -29,10 +30,14 @@ only).
 | 1.21, 1.21.11 | standard | forge | Mojang |
 | 1.21, 1.21.11 | lunar | none | Mojang (not the Vanilla names) |
 | 1.21, 1.21.11 | lunar | fabric | Intermediary |
+| 1.7.10, 1.8, 1.8.9 | standard | none (Vanilla) | obfuscated (`official`) |
+| 1.7.10, 1.8, 1.8.9 | standard | forge | SRG |
+| 1.8.9 | lunar | none | MCP |
 
-Configurations whose tables were verified identical share a profile (6 profiles for 10
-configurations); their identities stay separate. Any other version (`1.21.1`, snapshots, release
-candidates), and Lunar/Forge, is an unsupported configuration. `1.21.0` is the only alias.
+Configurations whose tables were verified identical share a profile (13 profiles for 17
+configurations); their identities stay separate. Any other version (`1.21.1`, `1.8.8`, snapshots,
+release candidates), Fabric before 1.21, and Lunar/Forge, is an unsupported configuration.
+`1.21.0` is the only alias.
 Provenance, reference builds and licences: [data/README.md](data/README.md),
 [spec/references.md](spec/references.md).
 
@@ -81,7 +86,8 @@ The code and the table format are under the [MIT licence](LICENSE).
 The tables in `data/` contain runtime names taken from third-party sources and are distributed
 as-is: the MIT licence does not cover those names, which remain subject to their owners' terms.
 They are derived from the Mojang client and mappings (© Mojang/Microsoft), Fabric Intermediary
-(CC0-1.0) and the Lunar Client class cache; Forge installers (LGPL-2.1-only) were only read to
-establish the Forge namespace. Per configuration, the sources and their terms are
+(CC0-1.0), MCP mappings (SRG and MCP names for 1.7.10 to 1.8.9, whose terms do not allow
+redistribution) and the Lunar Client class cache; Forge installers (LGPL-2.1-only) were only read
+to establish the Forge namespace. Per configuration, the sources and their terms are
 recorded in [`data/minecraft-v1.provenance.json`](data/minecraft-v1.provenance.json). This project
 is not affiliated with or endorsed by Mojang, Microsoft or Lunar Client.

@@ -17,7 +17,7 @@ Selection and resolution (`Dataset::select`), the cross-table audit (`Dataset::a
 
 ## Scope
 
-- Minecraft Java: **1.21 and 1.21.11**.
+- Minecraft Java: **1.21 and 1.21.11**; **1.7.10, 1.8 and 1.8.9** (MCP era).
 - Standard launcher: Vanilla, Fabric, and Forge.
 - Lunar: **Lunar** and **Lunar + Fabric** modules. According to the user's launcher report, no Forge module is offered for these versions.
 - Windows x64 only.
