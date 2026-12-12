@@ -1,6 +1,6 @@
 //! The bundled Minecraft v1 tables: every target configuration, every required symbol.
 //! Expected runtime names were cross-checked against the upstream files (Mojang
-//! `client_mappings`, Fabric Intermediary) and the runtime-namespace proofs of the generator.
+//! `client_mappings`, Fabric Intermediary, MCP) and the runtime-namespace proofs of the generator.
 
 use mc_mappings::{ClassId, Dataset, FieldId, Launcher, Loader, MethodId, ResolveError};
 
@@ -44,13 +44,28 @@ const TARGETS: [(&str, Launcher, Loader); 10] = [
     ("1.21.11", Launcher::Lunar, Loader::Fabric),
 ];
 
+/// Versions without Mojang mappings: catalog symbols are matched by MCP name.
+const LEGACY: [(&str, Launcher, Loader); 7] = [
+    ("1.7.10", Launcher::Standard, Loader::None),
+    ("1.7.10", Launcher::Standard, Loader::Forge),
+    ("1.8", Launcher::Standard, Loader::None),
+    ("1.8", Launcher::Standard, Loader::Forge),
+    ("1.8.9", Launcher::Standard, Loader::None),
+    ("1.8.9", Launcher::Standard, Loader::Forge),
+    ("1.8.9", Launcher::Lunar, Loader::None),
+];
+
+fn all_targets() -> impl Iterator<Item = (&'static str, Launcher, Loader)> {
+    TARGETS.into_iter().chain(LEGACY)
+}
+
 #[test]
 fn audit_passes_on_every_target_configuration() {
     let d = dataset();
     let report = d.audit();
     assert!(report.is_ok(), "{:#?}", report.problems);
-    assert_eq!(report.configurations.len(), 10);
-    for (v, l, o) in TARGETS {
+    assert_eq!(report.configurations.len(), 17);
+    for (v, l, o) in all_targets() {
         let c = report
             .configurations
             .iter()
@@ -59,11 +74,13 @@ fn audit_passes_on_every_target_configuration() {
             })
             .unwrap_or_else(|| panic!("{v} {l:?} {o:?} missing"));
         assert!(c.complete);
-        // Some packet symbols exist in one of the two versions only (spec/catalog.md).
-        let expected = if v == "1.21" {
-            [77, 90, 175]
-        } else {
-            [79, 90, 177]
+        // Symbols exist in some versions only (spec/catalog.md).
+        let expected = match v {
+            "1.7.10" => [45, 67, 60],
+            "1.8" => [51, 70, 86],
+            "1.8.9" => [51, 70, 87],
+            "1.21" => [77, 90, 175],
+            _ => [79, 90, 177],
         };
         assert_eq!([c.classes, c.fields, c.methods], expected);
     }
@@ -84,17 +101,17 @@ fn version_dependent_symbols() {
         older.ends_with("FZ)D") && newer.ends_with("FZ)F"),
         "{older} {newer}"
     );
-    // Packet content that exists in one version only: every such symbol resolves on the
-    // configurations of its version and is reported absent on the others.
+    // Symbols that exist in some versions only: every such symbol resolves on the
+    // configurations of its versions and is reported absent on the others.
     let (mut old, mut new) = (0, 0);
     for scope in &d.catalog.scoped {
         let id = scope.id.as_str();
         match scope.minecraft_versions.as_slice() {
             [v] if v == "1.21" => old += 1,
             [v] if v == "1.21.11" => new += 1,
-            other => panic!("{id}: unexpected scope {other:?}"),
+            _ => {}
         }
-        for (v, l, o) in TARGETS {
+        for (v, l, o) in all_targets() {
             let s = d.select(v, l, o).unwrap();
             let result = if let Some(c) = d.catalog.classes.iter().find(|c| c.as_str() == id) {
                 s.class(c).map(drop)
@@ -114,6 +131,8 @@ fn version_dependent_symbols() {
         }
     }
     assert_eq!((old, new), (8, 12), "8 methods; 2 classes and 10 methods");
+    // Every symbol of the catalog exists in 1.21 and 1.21.11, not all of them in 1.7.10 to 1.8.9.
+    assert_eq!(d.catalog.scoped.len(), 182);
 }
 
 #[test]
@@ -312,7 +331,18 @@ fn only_the_target_versions_are_supported() {
             .profile
             .profile_id
     );
-    for v in ["1.21.1", "1.21.10", "26.1", "1.21.11-rc1"] {
+    for v in ["1.7.10", "1.8", "1.8.9"] {
+        assert!(d.select(v, Launcher::Standard, Loader::None).is_ok(), "{v}");
+    }
+    for v in [
+        "1.21.1",
+        "1.21.10",
+        "26.1",
+        "1.21.11-rc1",
+        "1.8.0",
+        "1.8.8",
+        "1.7.2",
+    ] {
         assert!(
             d.select(v, Launcher::Standard, Loader::None).is_err(),
             "{v}"
@@ -355,4 +385,70 @@ fn symbols_for_the_mc_bridge_write_operations() {
         ),
         "net/minecraft/world/inventory/ClickType.QUICK_MOVE:Lnet/minecraft/world/inventory/ClickType;"
     );
+}
+
+#[test]
+fn legacy_profiles() {
+    let d = dataset();
+    let get = "minecraft.client.get_instance";
+    // Vanilla runs on obfuscated names, Forge on SRG names, Lunar 1.8.9 on MCP names.
+    assert_eq!(
+        method(&d, "1.7.10", Launcher::Standard, Loader::None, get),
+        ("bao.B()Lbao;".into(), true)
+    );
+    assert_eq!(
+        method(&d, "1.8", Launcher::Standard, Loader::None, get),
+        ("bsu.z()Lbsu;".into(), true)
+    );
+    assert_eq!(
+        method(&d, "1.8.9", Launcher::Standard, Loader::None, get),
+        ("ave.A()Lave;".into(), true)
+    );
+    for v in ["1.7.10", "1.8", "1.8.9"] {
+        assert_eq!(
+            method(&d, v, Launcher::Standard, Loader::Forge, get),
+            (
+                "net/minecraft/client/Minecraft.func_71410_x()Lnet/minecraft/client/Minecraft;"
+                    .into(),
+                true
+            )
+        );
+    }
+    assert_eq!(
+        method(&d, "1.8.9", Launcher::Lunar, Loader::None, get),
+        (
+            "net/minecraft/client/Minecraft.getMinecraft()Lnet/minecraft/client/Minecraft;".into(),
+            true
+        )
+    );
+    // In 1.7.10 the network client player is EntityPlayerSP's subclass.
+    assert_eq!(
+        class(
+            &d,
+            "1.7.10",
+            Launcher::Standard,
+            Loader::Forge,
+            "minecraft.local_player"
+        ),
+        "net/minecraft/client/entity/EntityClientPlayerMP"
+    );
+    // Same symbol, legacy type: a keyboard code instead of InputConstants.Key.
+    assert!(
+        field(
+            &d,
+            "1.8.9",
+            Launcher::Lunar,
+            Loader::None,
+            "minecraft.key_mapping.key"
+        )
+        .ends_with(".keyCode:I")
+    );
+    // Symbols without a legacy equivalent are absent, not guessed.
+    for (v, l, o) in LEGACY {
+        let s = d.select(v, l, o).unwrap();
+        assert!(matches!(
+            s.class(&"minecraft.click_type".parse::<ClassId>().unwrap()),
+            Err(ResolveError::AbsentInVersion { .. })
+        ));
+    }
 }
