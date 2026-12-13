@@ -1,0 +1,2276 @@
+{
+  "classes": [
+    {
+      "id": "minecraft.client",
+      "runtime_name": "net/minecraft/client/Minecraft"
+    },
+    {
+      "id": "minecraft.user",
+      "runtime_name": "net/minecraft/util/Session"
+    },
+    {
+      "id": "minecraft.entity",
+      "runtime_name": "net/minecraft/entity/Entity"
+    },
+    {
+      "id": "minecraft.living_entity",
+      "runtime_name": "net/minecraft/entity/EntityLivingBase"
+    },
+    {
+      "id": "minecraft.player",
+      "runtime_name": "net/minecraft/entity/player/EntityPlayer"
+    },
+    {
+      "id": "minecraft.local_player",
+      "runtime_name": "net/minecraft/client/entity/EntityClientPlayerMP"
+    },
+    {
+      "id": "minecraft.inventory",
+      "runtime_name": "net/minecraft/entity/player/InventoryPlayer"
+    },
+    {
+      "id": "minecraft.item_stack",
+      "runtime_name": "net/minecraft/item/ItemStack"
+    },
+    {
+      "id": "minecraft.item",
+      "runtime_name": "net/minecraft/item/Item"
+    },
+    {
+      "id": "minecraft.level",
+      "runtime_name": "net/minecraft/world/World"
+    },
+    {
+      "id": "minecraft.client_level",
+      "runtime_name": "net/minecraft/client/multiplayer/WorldClient"
+    },
+    {
+      "id": "minecraft.resource_location",
+      "runtime_name": "net/minecraft/util/ResourceLocation"
+    },
+    {
+      "id": "minecraft.vec3",
+      "runtime_name": "net/minecraft/util/Vec3"
+    },
+    {
+      "id": "minecraft.multi_player_game_mode",
+      "runtime_name": "net/minecraft/client/multiplayer/PlayerControllerMP"
+    },
+    {
+      "id": "minecraft.abstract_container_menu",
+      "runtime_name": "net/minecraft/inventory/Container"
+    },
+    {
+      "id": "minecraft.aabb",
+      "runtime_name": "net/minecraft/util/AxisAlignedBB"
+    },
+    {
+      "id": "minecraft.component",
+      "runtime_name": "net/minecraft/util/IChatComponent"
+    },
+    {
+      "id": "minecraft.food_data",
+      "runtime_name": "net/minecraft/util/FoodStats"
+    },
+    {
+      "id": "minecraft.game_type",
+      "runtime_name": "net/minecraft/world/WorldSettings$GameType"
+    },
+    {
+      "id": "minecraft.abilities",
+      "runtime_name": "net/minecraft/entity/player/PlayerCapabilities"
+    },
+    {
+      "id": "minecraft.game_renderer",
+      "runtime_name": "net/minecraft/client/renderer/EntityRenderer"
+    },
+    {
+      "id": "minecraft.hit_result",
+      "runtime_name": "net/minecraft/util/MovingObjectPosition"
+    },
+    {
+      "id": "minecraft.hit_result_type",
+      "runtime_name": "net/minecraft/util/MovingObjectPosition$MovingObjectType"
+    },
+    {
+      "id": "minecraft.direction",
+      "runtime_name": "net/minecraft/util/EnumFacing"
+    },
+    {
+      "id": "minecraft.block_getter",
+      "runtime_name": "net/minecraft/world/IBlockAccess"
+    },
+    {
+      "id": "minecraft.block",
+      "runtime_name": "net/minecraft/block/Block"
+    },
+    {
+      "id": "minecraft.options",
+      "runtime_name": "net/minecraft/client/settings/GameSettings"
+    },
+    {
+      "id": "minecraft.screen",
+      "runtime_name": "net/minecraft/client/gui/GuiScreen"
+    },
+    {
+      "id": "minecraft.chat_screen",
+      "runtime_name": "net/minecraft/client/gui/GuiChat"
+    },
+    {
+      "id": "minecraft.inventory_screen",
+      "runtime_name": "net/minecraft/client/gui/inventory/GuiInventory"
+    },
+    {
+      "id": "minecraft.creative_mode_inventory_screen",
+      "runtime_name": "net/minecraft/client/gui/inventory/GuiContainerCreative"
+    },
+    {
+      "id": "minecraft.abstract_container_screen",
+      "runtime_name": "net/minecraft/client/gui/inventory/GuiContainer"
+    },
+    {
+      "id": "minecraft.slot",
+      "runtime_name": "net/minecraft/inventory/Slot"
+    },
+    {
+      "id": "minecraft.mob_effect_instance",
+      "runtime_name": "net/minecraft/potion/PotionEffect"
+    },
+    {
+      "id": "minecraft.attribute_map",
+      "runtime_name": "net/minecraft/entity/ai/attributes/BaseAttributeMap"
+    },
+    {
+      "id": "minecraft.attribute_instance",
+      "runtime_name": "net/minecraft/entity/ai/attributes/IAttributeInstance"
+    },
+    {
+      "id": "minecraft.client_packet_listener",
+      "runtime_name": "net/minecraft/client/network/NetHandlerPlayClient"
+    },
+    {
+      "id": "minecraft.key_mapping",
+      "runtime_name": "net/minecraft/client/settings/KeyBinding"
+    },
+    {
+      "id": "minecraft.delta_tracker_timer",
+      "runtime_name": "net/minecraft/util/Timer"
+    },
+    {
+      "id": "minecraft.mouse_handler",
+      "runtime_name": "net/minecraft/util/MouseHelper"
+    },
+    {
+      "id": "minecraft.packet",
+      "runtime_name": "net/minecraft/network/Packet"
+    },
+    {
+      "id": "minecraft.set_entity_motion_packet",
+      "runtime_name": "net/minecraft/network/play/server/S12PacketEntityVelocity"
+    },
+    {
+      "id": "minecraft.teleport_entity_packet",
+      "runtime_name": "net/minecraft/network/play/server/S18PacketEntityTeleport"
+    },
+    {
+      "id": "minecraft.move_entity_packet",
+      "runtime_name": "net/minecraft/network/play/server/S14PacketEntity"
+    },
+    {
+      "id": "minecraft.move_player_packet",
+      "runtime_name": "net/minecraft/network/play/client/C03PacketPlayer"
+    },
+    {
+      "id": "minecraft.world_provider",
+      "runtime_name": "net/minecraft/world/WorldProvider"
+    },
+    {
+      "id": "minecraft.entity_list",
+      "runtime_name": "net/minecraft/entity/EntityList"
+    },
+    {
+      "id": "minecraft.item_entity",
+      "runtime_name": "net/minecraft/entity/item/EntityItem"
+    },
+    {
+      "id": "minecraft.enchantment_helper",
+      "runtime_name": "net/minecraft/enchantment/EnchantmentHelper"
+    },
+    {
+      "id": "minecraft.enchantment",
+      "runtime_name": "net/minecraft/enchantment/Enchantment"
+    },
+    {
+      "id": "minecraft.potion",
+      "runtime_name": "net/minecraft/potion/Potion"
+    },
+    {
+      "id": "minecraft.material",
+      "runtime_name": "net/minecraft/block/material/Material"
+    },
+    {
+      "id": "minecraft.attribute",
+      "runtime_name": "net/minecraft/entity/ai/attributes/IAttribute"
+    }
+  ],
+  "fields": [
+    {
+      "id": "minecraft.client.player",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71439_g",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.local_player"
+      }
+    },
+    {
+      "id": "minecraft.client.level",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71441_e",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.client_level"
+      }
+    },
+    {
+      "id": "minecraft.client.game_mode",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71442_b",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.multi_player_game_mode"
+      }
+    },
+    {
+      "id": "minecraft.player.container_menu",
+      "owner": "minecraft.player",
+      "runtime_name": "field_71070_bA",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.abstract_container_menu"
+      }
+    },
+    {
+      "id": "minecraft.inventory.selected",
+      "owner": "minecraft.inventory",
+      "runtime_name": "field_70461_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.abstract_container_menu.container_id",
+      "owner": "minecraft.abstract_container_menu",
+      "runtime_name": "field_75152_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.vec3.x",
+      "owner": "minecraft.vec3",
+      "runtime_name": "field_72450_a",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.vec3.y",
+      "owner": "minecraft.vec3",
+      "runtime_name": "field_72448_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.vec3.z",
+      "owner": "minecraft.vec3",
+      "runtime_name": "field_72449_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.min_x",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72340_a",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.min_y",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72338_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.min_z",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72339_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.max_x",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72336_d",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.max_y",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72337_e",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.aabb.max_z",
+      "owner": "minecraft.aabb",
+      "runtime_name": "field_72334_f",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.xo",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70169_q",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.yo",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70167_r",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.zo",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70166_s",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.hurt_time",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "field_70737_aN",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.entity.tick_count",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70173_aa",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.game_type.survival",
+      "owner": "minecraft.game_type",
+      "runtime_name": "SURVIVAL",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.game_type"
+      }
+    },
+    {
+      "id": "minecraft.game_type.creative",
+      "owner": "minecraft.game_type",
+      "runtime_name": "CREATIVE",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.game_type"
+      }
+    },
+    {
+      "id": "minecraft.game_type.adventure",
+      "owner": "minecraft.game_type",
+      "runtime_name": "ADVENTURE",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.game_type"
+      }
+    },
+    {
+      "id": "minecraft.abilities.flying",
+      "owner": "minecraft.abilities",
+      "runtime_name": "field_75100_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.abilities.mayfly",
+      "owner": "minecraft.abilities",
+      "runtime_name": "field_75101_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.abilities.instabuild",
+      "owner": "minecraft.abilities",
+      "runtime_name": "field_75098_d",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.y_rot",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70177_z",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.entity.x_rot",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70125_A",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.entity.y_rot_o",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70126_B",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.entity.x_rot_o",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70127_C",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.client.game_renderer",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71460_t",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.game_renderer"
+      }
+    },
+    {
+      "id": "minecraft.client.hit_result",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71476_x",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.hit_result"
+      }
+    },
+    {
+      "id": "minecraft.hit_result_type.miss",
+      "owner": "minecraft.hit_result_type",
+      "runtime_name": "MISS",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.hit_result_type"
+      }
+    },
+    {
+      "id": "minecraft.hit_result_type.block",
+      "owner": "minecraft.hit_result_type",
+      "runtime_name": "BLOCK",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.hit_result_type"
+      }
+    },
+    {
+      "id": "minecraft.hit_result_type.entity",
+      "owner": "minecraft.hit_result_type",
+      "runtime_name": "ENTITY",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.hit_result_type"
+      }
+    },
+    {
+      "id": "minecraft.client.options",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71474_y",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.options"
+      }
+    },
+    {
+      "id": "minecraft.client.screen",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71462_r",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.screen"
+      }
+    },
+    {
+      "id": "minecraft.abstract_container_menu.slots",
+      "owner": "minecraft.abstract_container_menu",
+      "runtime_name": "field_75151_b",
+      "static": false,
+      "type": {
+        "kind": "external",
+        "runtime_name": "java/util/List"
+      }
+    },
+    {
+      "id": "minecraft.attribute_map.attributes",
+      "owner": "minecraft.attribute_map",
+      "runtime_name": "field_111154_a",
+      "static": false,
+      "type": {
+        "kind": "external",
+        "runtime_name": "java/util/Map"
+      }
+    },
+    {
+      "id": "minecraft.key_mapping.click_count",
+      "owner": "minecraft.key_mapping",
+      "runtime_name": "field_151474_i",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.key_mapping.key",
+      "owner": "minecraft.key_mapping",
+      "runtime_name": "field_74512_d",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.key_mapping.down",
+      "owner": "minecraft.key_mapping",
+      "runtime_name": "field_74513_e",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.options.key_attack",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74312_F",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_use",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74313_G",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_up",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74351_w",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_down",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74368_y",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_left",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74370_x",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_right",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74366_z",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_jump",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74314_A",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_shift",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74311_E",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_sprint",
+      "owner": "minecraft.options",
+      "runtime_name": "field_151444_V",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_drop",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74316_C",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.key_mapping"
+      }
+    },
+    {
+      "id": "minecraft.options.key_hotbar_slots",
+      "owner": "minecraft.options",
+      "runtime_name": "field_151456_ac",
+      "static": false,
+      "type": {
+        "kind": "array",
+        "element": {
+          "kind": "class",
+          "id": "minecraft.key_mapping"
+        }
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.destroy_progress",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "field_78770_f",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.client.right_click_delay",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71467_ac",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.client.miss_time",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71429_W",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.client.timer",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71428_T",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.delta_tracker_timer"
+      }
+    },
+    {
+      "id": "minecraft.client.mouse_handler",
+      "owner": "minecraft.client",
+      "runtime_name": "field_71417_B",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.mouse_handler"
+      }
+    },
+    {
+      "id": "minecraft.mouse_handler.accumulated_dx",
+      "owner": "minecraft.mouse_handler",
+      "runtime_name": "field_74377_a",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.mouse_handler.accumulated_dy",
+      "owner": "minecraft.mouse_handler",
+      "runtime_name": "field_74375_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.x",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149479_a",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.y",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149477_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.z",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149478_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.y_rot",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149476_e",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.x_rot",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149473_f",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.move_player_packet.has_rot",
+      "owner": "minecraft.move_player_packet",
+      "runtime_name": "field_149481_i",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.fall_distance",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70143_R",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.level.provider",
+      "owner": "minecraft.level",
+      "runtime_name": "field_73011_w",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.world_provider"
+      }
+    },
+    {
+      "id": "minecraft.world_provider.dimension_id",
+      "owner": "minecraft.world_provider",
+      "runtime_name": "field_76574_g",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.entity.pos_x",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70165_t",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.pos_y",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70163_u",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.pos_z",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70161_v",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.motion_x",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70159_w",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.motion_y",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70181_x",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.motion_z",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70179_y",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.entity.on_ground_flag",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70122_E",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.is_dead",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70128_L",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.riding_entity",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70154_o",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.entity"
+      }
+    },
+    {
+      "id": "minecraft.entity.bounding_box",
+      "owner": "minecraft.entity",
+      "runtime_name": "field_70121_D",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.aabb"
+      }
+    },
+    {
+      "id": "minecraft.item_stack.stack_size",
+      "owner": "minecraft.item_stack",
+      "runtime_name": "field_77994_a",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.player.inventory",
+      "owner": "minecraft.player",
+      "runtime_name": "field_71071_by",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.inventory"
+      }
+    },
+    {
+      "id": "minecraft.player.capabilities",
+      "owner": "minecraft.player",
+      "runtime_name": "field_71075_bZ",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.abilities"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.current_game_type",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "field_78779_k",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.game_type"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.is_hitting_block",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "field_78778_j",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.type_of_hit",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72313_a",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.hit_result_type"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.hit_vec",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72307_f",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.vec3"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.entity_hit",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72308_g",
+      "static": false,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.entity"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.side_hit",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72310_e",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.block_x",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72311_b",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.block_y",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72312_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.hit_result.block_z",
+      "owner": "minecraft.hit_result",
+      "runtime_name": "field_72309_d",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.potion.potion_types",
+      "owner": "minecraft.potion",
+      "runtime_name": "field_76425_a",
+      "static": true,
+      "type": {
+        "kind": "array",
+        "element": {
+          "kind": "class",
+          "id": "minecraft.potion"
+        }
+      }
+    },
+    {
+      "id": "minecraft.enchantment.enchantments_list",
+      "owner": "minecraft.enchantment",
+      "runtime_name": "field_77331_b",
+      "static": true,
+      "type": {
+        "kind": "array",
+        "element": {
+          "kind": "class",
+          "id": "minecraft.enchantment"
+        }
+      }
+    },
+    {
+      "id": "minecraft.material.air",
+      "owner": "minecraft.material",
+      "runtime_name": "field_151579_a",
+      "static": true,
+      "type": {
+        "kind": "class",
+        "id": "minecraft.material"
+      }
+    },
+    {
+      "id": "minecraft.delta_tracker_timer.timer_speed",
+      "owner": "minecraft.delta_tracker_timer",
+      "runtime_name": "field_74278_d",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.options.mouse_sensitivity",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74341_c",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.options.fov_setting",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74334_X",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.options.gamma_setting",
+      "owner": "minecraft.options",
+      "runtime_name": "field_74333_Y",
+      "static": false,
+      "type": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    }
+  ],
+  "methods": [
+    {
+      "id": "minecraft.client.get_instance",
+      "owner": "minecraft.client",
+      "runtime_name": "func_71410_x",
+      "static": true,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.client"
+      }
+    },
+    {
+      "id": "minecraft.client.get_user",
+      "owner": "minecraft.client",
+      "runtime_name": "func_110432_I",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.user"
+      }
+    },
+    {
+      "id": "minecraft.client.tick",
+      "owner": "minecraft.client",
+      "runtime_name": "func_71407_l",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.user.get_name",
+      "owner": "minecraft.user",
+      "runtime_name": "func_111285_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.entity.get_id",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_145782_y",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.entity.get_uuid",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_110124_au",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/util/UUID"
+      }
+    },
+    {
+      "id": "minecraft.entity.set_delta_movement",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70016_h",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.entity.is_alive",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70089_S",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_health",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_110143_aJ",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_max_health",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_110138_aP",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.inventory.get_item",
+      "owner": "minecraft.inventory",
+      "runtime_name": "func_70301_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.inventory.get_container_size",
+      "owner": "minecraft.inventory",
+      "runtime_name": "func_70302_i_",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.item_stack.get_item",
+      "owner": "minecraft.item_stack",
+      "runtime_name": "func_77973_b",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item"
+      }
+    },
+    {
+      "id": "minecraft.item.get_description_id",
+      "owner": "minecraft.item",
+      "runtime_name": "func_77658_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.client_level.entities_for_rendering",
+      "owner": "minecraft.level",
+      "runtime_name": "func_72910_y",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/util/List"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.handle_inventory_mouse_click",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78753_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.player"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.entity.get_eye_height",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70047_e",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.entity.is_shift_key_down",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70093_af",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.is_sprinting",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70051_ag",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.entity.is_invisible",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_82150_aj",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.component.get_string",
+      "owner": "minecraft.component",
+      "runtime_name": "func_150260_c",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.player.get_game_profile",
+      "owner": "minecraft.player",
+      "runtime_name": "func_146103_bH",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "com/mojang/authlib/GameProfile"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_item_by_slot",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_71124_b",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_absorption_amount",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_110139_bj",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.player.get_food_data",
+      "owner": "minecraft.player",
+      "runtime_name": "func_71024_bL",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.food_data"
+      }
+    },
+    {
+      "id": "minecraft.food_data.get_food_level",
+      "owner": "minecraft.food_data",
+      "runtime_name": "func_75116_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.food_data.get_saturation_level",
+      "owner": "minecraft.food_data",
+      "runtime_name": "func_75115_e",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.item_stack.get_damage_value",
+      "owner": "minecraft.item_stack",
+      "runtime_name": "func_77952_i",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.item_stack.get_max_damage",
+      "owner": "minecraft.item_stack",
+      "runtime_name": "func_77958_k",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_main_hand_item",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_70694_bm",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.local_player.send_position",
+      "owner": "minecraft.local_player",
+      "runtime_name": "func_71166_b",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.game_renderer.pick",
+      "owner": "minecraft.game_renderer",
+      "runtime_name": "func_78473_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "float"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.direction.from_3d_data_value",
+      "owner": "minecraft.direction",
+      "runtime_name": "func_82600_a",
+      "static": true,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.direction"
+      }
+    },
+    {
+      "id": "minecraft.block.get_description_id",
+      "owner": "minecraft.block",
+      "runtime_name": "func_149739_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.vec3.new",
+      "owner": "minecraft.vec3",
+      "runtime_name": "<init>",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.slot.get_item",
+      "owner": "minecraft.slot",
+      "runtime_name": "func_75211_c",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_active_effects",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_70651_bq",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/util/Collection"
+      }
+    },
+    {
+      "id": "minecraft.mob_effect_instance.get_effect",
+      "owner": "minecraft.mob_effect_instance",
+      "runtime_name": "func_76456_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.mob_effect_instance.get_amplifier",
+      "owner": "minecraft.mob_effect_instance",
+      "runtime_name": "func_76458_c",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.mob_effect_instance.get_duration",
+      "owner": "minecraft.mob_effect_instance",
+      "runtime_name": "func_76459_b",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.get_attributes",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_110140_aT",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.attribute_map"
+      }
+    },
+    {
+      "id": "minecraft.attribute_instance.get_attribute",
+      "owner": "minecraft.attribute_instance",
+      "runtime_name": "func_111123_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.attribute"
+      }
+    },
+    {
+      "id": "minecraft.attribute_instance.get_base_value",
+      "owner": "minecraft.attribute_instance",
+      "runtime_name": "func_111125_b",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.attribute_instance.get_value",
+      "owner": "minecraft.attribute_instance",
+      "runtime_name": "func_111126_e",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "double"
+      }
+    },
+    {
+      "id": "minecraft.attribute_instance.set_base_value",
+      "owner": "minecraft.attribute_instance",
+      "runtime_name": "func_111128_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "double"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.client.get_connection",
+      "owner": "minecraft.client",
+      "runtime_name": "func_147114_u",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.client_packet_listener"
+      }
+    },
+    {
+      "id": "minecraft.key_mapping.is_down",
+      "owner": "minecraft.key_mapping",
+      "runtime_name": "func_151470_d",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.client_level.get_entity",
+      "owner": "minecraft.client_level",
+      "runtime_name": "func_73045_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.entity"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.attack",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78764_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.player"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.entity"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.use_item",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78769_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.player"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.level"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.item_stack"
+        }
+      ],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.release_using_item",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78766_c",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.player"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.interact",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78768_b",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.player"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.entity"
+        }
+      ],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.multi_player_game_mode.stop_destroy_block",
+      "owner": "minecraft.multi_player_game_mode",
+      "runtime_name": "func_78767_c",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.living_entity.swing",
+      "owner": "minecraft.living_entity",
+      "runtime_name": "func_71038_i",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.entity.set_pos",
+      "owner": "minecraft.entity",
+      "runtime_name": "func_70107_b",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        },
+        {
+          "kind": "primitive",
+          "name": "double"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.local_player.respawn",
+      "owner": "minecraft.local_player",
+      "runtime_name": "func_71004_bE",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.client_packet_listener.send",
+      "owner": "minecraft.client_packet_listener",
+      "runtime_name": "func_147297_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.packet"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.client_packet_listener.handle_set_entity_motion",
+      "owner": "minecraft.client_packet_listener",
+      "runtime_name": "func_147244_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.set_entity_motion_packet"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.client_packet_listener.handle_teleport_entity",
+      "owner": "minecraft.client_packet_listener",
+      "runtime_name": "func_147275_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.teleport_entity_packet"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.client_packet_listener.handle_move_entity",
+      "owner": "minecraft.client_packet_listener",
+      "runtime_name": "func_147259_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.move_entity_packet"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.game_renderer.get_fov",
+      "owner": "minecraft.game_renderer",
+      "runtime_name": "func_78481_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "float"
+        },
+        {
+          "kind": "primitive",
+          "name": "boolean"
+        }
+      ],
+      "returns": {
+        "kind": "primitive",
+        "name": "float"
+      }
+    },
+    {
+      "id": "minecraft.entity_list.get_entity_string",
+      "owner": "minecraft.entity_list",
+      "runtime_name": "func_75621_b",
+      "static": true,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.entity"
+        }
+      ],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.enchantment_helper.get_enchantments",
+      "owner": "minecraft.enchantment_helper",
+      "runtime_name": "func_82781_a",
+      "static": true,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.item_stack"
+        }
+      ],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/util/Map"
+      }
+    },
+    {
+      "id": "minecraft.enchantment.get_name",
+      "owner": "minecraft.enchantment",
+      "runtime_name": "func_77320_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.potion.get_name",
+      "owner": "minecraft.potion",
+      "runtime_name": "func_76393_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.player.is_using_item",
+      "owner": "minecraft.player",
+      "runtime_name": "func_71039_bw",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.player.get_item_in_use_count",
+      "owner": "minecraft.player",
+      "runtime_name": "func_71052_bv",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "int"
+      }
+    },
+    {
+      "id": "minecraft.inventory.get_item_stack",
+      "owner": "minecraft.inventory",
+      "runtime_name": "func_70445_o",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_stack"
+      }
+    },
+    {
+      "id": "minecraft.local_player.drop_one_item",
+      "owner": "minecraft.local_player",
+      "runtime_name": "func_71040_bB",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "boolean"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.item_entity"
+      }
+    },
+    {
+      "id": "minecraft.local_player.send_chat_message",
+      "owner": "minecraft.local_player",
+      "runtime_name": "func_71165_d",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "external",
+          "runtime_name": "java/lang/String"
+        }
+      ],
+      "returns": {
+        "kind": "void"
+      }
+    },
+    {
+      "id": "minecraft.level.get_block",
+      "owner": "minecraft.level",
+      "runtime_name": "func_147439_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.block"
+      }
+    },
+    {
+      "id": "minecraft.level.ray_trace_blocks",
+      "owner": "minecraft.level",
+      "runtime_name": "func_147447_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.vec3"
+        },
+        {
+          "kind": "class",
+          "id": "minecraft.vec3"
+        },
+        {
+          "kind": "primitive",
+          "name": "boolean"
+        },
+        {
+          "kind": "primitive",
+          "name": "boolean"
+        },
+        {
+          "kind": "primitive",
+          "name": "boolean"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.hit_result"
+      }
+    },
+    {
+      "id": "minecraft.block.get_material",
+      "owner": "minecraft.block",
+      "runtime_name": "func_149688_o",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.material"
+      }
+    },
+    {
+      "id": "minecraft.block.get_collision_bounding_box_from_pool",
+      "owner": "minecraft.block",
+      "runtime_name": "func_149668_a",
+      "static": false,
+      "parameters": [
+        {
+          "kind": "class",
+          "id": "minecraft.level"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        },
+        {
+          "kind": "primitive",
+          "name": "int"
+        }
+      ],
+      "returns": {
+        "kind": "class",
+        "id": "minecraft.aabb"
+      }
+    },
+    {
+      "id": "minecraft.material.is_liquid",
+      "owner": "minecraft.material",
+      "runtime_name": "func_76224_d",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.material.is_replaceable",
+      "owner": "minecraft.material",
+      "runtime_name": "func_76222_j",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "primitive",
+        "name": "boolean"
+      }
+    },
+    {
+      "id": "minecraft.user.get_player_id",
+      "owner": "minecraft.user",
+      "runtime_name": "func_148255_b",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    },
+    {
+      "id": "minecraft.attribute.get_attribute_unlocalized_name",
+      "owner": "minecraft.attribute",
+      "runtime_name": "func_111108_a",
+      "static": false,
+      "parameters": [],
+      "returns": {
+        "kind": "external",
+        "runtime_name": "java/lang/String"
+      }
+    }
+  ]
+}

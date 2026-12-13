@@ -13,7 +13,7 @@
 Implementation and validation progress is tracked in tickets and issues. These documents define the intended coverage without duplicating progress tracking.
 
 The Rust model and structural/local JSON validation are implemented in the crate.
-Selection and resolution (`Dataset::select`), the cross-table audit (`Dataset::audit`) and the Minecraft v1 tables (`data/minecraft-v1.json`, see [catalog](catalog.md)) are implemented.
+Selection and resolution (`Dataset::select`), the cross-table audit (`Dataset::audit`) and the Minecraft v1 tables (`data/`, see [catalog](catalog.md)) are implemented.
 
 ## Scope
 

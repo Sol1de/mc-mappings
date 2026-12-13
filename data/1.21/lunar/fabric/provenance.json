@@ -1,0 +1,113 @@
+{
+  "catalog_sha256": "18b67c4131a1add3ed77e17b332084903162295cdc4b2b46a169052e6339d5c6",
+  "data_version": 6,
+  "generator": "mc_mappings_generator 0.1.0",
+  "input": {
+    "configuration": {
+      "launcher": "lunar",
+      "loader": "fabric",
+      "loader_version": "0.20.1",
+      "minecraft_version": "1.21"
+    },
+    "file": "lunar-fabric-0.20.1.json",
+    "provenance": {
+      "coverage": {
+        "classes": 1.0,
+        "fields": 1.0,
+        "methods": 1.0
+      },
+      "generator": "mc_mappings_generator 0.1.0",
+      "runtime_detection": {
+        "classes": "intermediary",
+        "lunar_classpath": [
+          "common-0.1.0-SNAPSHOT-all-nomappings.jar with checksum 743069a",
+          "lunar-platform-mappings-v1_21_0.jar with checksum bcd49680",
+          "lunar-fabric-mixins-0.1.0-SNAPSHOT-all.jar with checksum 1dbd36dd",
+          "lunar-entitytexturefeatures-mixins-0.1.0-SNAPSHOT-all.jar with checksum 5c25de1c",
+          "lunar-ferrite-core-mixins-0.1.0-SNAPSHOT-all.jar with checksum 8534d72",
+          "lunar-flashback-mixins-0.1.0-SNAPSHOT-all.jar with checksum dddc012a",
+          "lunar-lithium-mixins-0.1.0-SNAPSHOT-all.jar with checksum 7946afd0",
+          "lunar-modmenu-mixins-0.1.0-SNAPSHOT-all.jar with checksum f1924cc5",
+          "lunar-moreculling-mixins-0.1.0-SNAPSHOT-all.jar with checksum dd942ecb",
+          "lunar-noxesium-mixins-0.1.0-SNAPSHOT-all.jar with checksum 5c7f04d7",
+          "lunar-replaymod-fabric-mixins-0.1.0-SNAPSHOT-all.jar with checksum 5919e6f5",
+          "lunar-sodium-mixins-0.1.0-SNAPSHOT-all.jar with checksum ff0e8e53",
+          "genesis-0.1.0-SNAPSHOT-all.jar with checksum a425c132",
+          "lunar-lang.jar with checksum bb169f1d",
+          "lunar.jar with checksum bc92bf50",
+          "modern-0.1.0-SNAPSHOT-all-nomappings.jar with checksum cdd2d76d"
+        ],
+        "members": "intermediary",
+        "method": "detected",
+        "verdict": {
+          "class_scores": {
+            "intermediary": 1.0,
+            "mojang": 0.003,
+            "official": 0.003,
+            "yarn": 0.0023
+          },
+          "classes": "intermediary",
+          "member_scores": {
+            "intermediary": 1.0,
+            "mojang": 0.0613,
+            "official": 0.0613,
+            "yarn": 0.1679
+          },
+          "members": "intermediary",
+          "method": "detected",
+          "unmatched_classes": 182,
+          "unmatched_members": 0
+        }
+      },
+      "sources": [
+        {
+          "id": "mojang.version",
+          "license": "Mojang",
+          "sha256": "4a68593d0739e1b6e34f97271073ea60001d1ea4f71e1aa48137c8309eb55cd7",
+          "size": 38465,
+          "url": "https://piston-meta.mojang.com/v1/packages/54a701286f1497d9781f97095f3b5ad0bf027c4d/1.21.json"
+        },
+        {
+          "id": "mojang.client",
+          "license": "Mojang (no redistribution)",
+          "sha256": "4b56bc9b44de7e88f9fbb52e716c18240da34469fcbafa5ed2e75b04d60617e8",
+          "size": 26836080,
+          "url": "https://piston-data.mojang.com/v1/objects/0e9a07b9bb3390602f977073aa12884a4ce12431/client.jar"
+        },
+        {
+          "id": "mojang.client_mappings",
+          "license": "Mojang (no redistribution)",
+          "sha256": "127485d79248d4ae2955a7d061c3626d38853ecb054c4d008707732264b0aac1",
+          "size": 9597156,
+          "url": "https://piston-data.mojang.com/v1/objects/0530a206839eb1e9b35ec86acbbe394b07a2d9fb/client.txt"
+        },
+        {
+          "id": "fabric.intermediary",
+          "license": "CC0-1.0",
+          "sha256": "5567849f76f552ec3dac68bbb1da92d345e588bc28416cc176bfb9dda1bfd1ec",
+          "size": 582846,
+          "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21/intermediary-1.21-v2.jar"
+        },
+        {
+          "id": "fabric.yarn",
+          "license": "CC0-1.0",
+          "sha256": "543821c216cfdf35549b19c40852d317f4448e2b7c8a39f87da8f482b752aeed",
+          "size": 1462928,
+          "url": "https://maven.fabricmc.net/net/fabricmc/yarn/1.21+build.9/yarn-1.21+build.9-mergedv2.jar"
+        },
+        {
+          "id": "lunar.bake",
+          "license": "Lunar Client (no redistribution)",
+          "sha256": "6c6faafc2e32c8ed9abe39da67e3bc3b40f9dcb1030db6ef4fda1b62ada17457",
+          "size": 36994474,
+          "url": "lunar:offline/multiver/cache/b7f47949/f89810f7/bake.zip"
+        }
+      ],
+      "verification": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "sha256": "a3afbce8f24c6c0122e62e6e06c8e6ac76795d33f736b6f879626057433740ba"
+  }
+}

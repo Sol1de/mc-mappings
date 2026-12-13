@@ -1,0 +1,77 @@
+{
+  "catalog_sha256": "18b67c4131a1add3ed77e17b332084903162295cdc4b2b46a169052e6339d5c6",
+  "data_version": 6,
+  "generator": "mc_mappings_generator 0.1.0",
+  "input": {
+    "configuration": {
+      "launcher": "official",
+      "loader": "fabric",
+      "loader_version": "0.20.1",
+      "minecraft_version": "1.21.11"
+    },
+    "file": "official-fabric-0.20.1.json",
+    "provenance": {
+      "coverage": {
+        "classes": 1.0,
+        "fields": 1.0,
+        "methods": 1.0
+      },
+      "generator": "mc_mappings_generator 0.1.0",
+      "runtime_detection": {
+        "classes": "intermediary",
+        "evidence": "fabric launch profile libraries: intermediary Some(\"1.21.11\")",
+        "members": "intermediary",
+        "method": "derived"
+      },
+      "sources": [
+        {
+          "id": "mojang.version",
+          "license": "Mojang",
+          "sha256": "2a8f2b9937eaa72b06bd7e1ac21ce31c8232a21707c566a18e06a23fa2363482",
+          "size": 42248,
+          "url": "https://piston-meta.mojang.com/v1/packages/0cf08675e8ca56593f47d784776cb6cd39d1fde6/1.21.11.json"
+        },
+        {
+          "id": "mojang.client",
+          "license": "Mojang (no redistribution)",
+          "sha256": "1473c9489ac50fda3c435049a76a70d61a10b8610db27f5ba9d8756b686cd3bd",
+          "size": 31152600,
+          "url": "https://piston-data.mojang.com/v1/objects/ba2df812c2d12e0219c489c4cd9a5e1f0760f5bd/client.jar"
+        },
+        {
+          "id": "mojang.client_mappings",
+          "license": "Mojang (no redistribution)",
+          "sha256": "517799a8485e107e932dc1bd27c002b2d0b9207eb2396b685bcfe6c3321a9fbd",
+          "size": 11779287,
+          "url": "https://piston-data.mojang.com/v1/objects/031a68bebf55d824f66d6573d8c752f0e1bf232a/client.txt"
+        },
+        {
+          "id": "fabric.intermediary",
+          "license": "CC0-1.0",
+          "sha256": "f45b9530d0becae596fd48743e3ee1733cc2cdc69128cdb7d8d3571de163ab87",
+          "size": 707972,
+          "url": "https://maven.fabricmc.net/net/fabricmc/intermediary/1.21.11/intermediary-1.21.11-v2.jar"
+        },
+        {
+          "id": "fabric.yarn",
+          "license": "CC0-1.0",
+          "sha256": "5c86a80be8842d8cbd72d5d45bcb22838fce1db5fc65133bbd7bc54d6f356db6",
+          "size": 1712478,
+          "url": "https://maven.fabricmc.net/net/fabricmc/yarn/1.21.11+build.6/yarn-1.21.11+build.6-mergedv2.jar"
+        },
+        {
+          "id": "fabric.profile",
+          "license": "",
+          "sha256": "7d3978ccef56f11a1d858c01ce7d61c770638ee1b0288c75fc9eda217c7ca674",
+          "size": 2925,
+          "url": "https://meta.fabricmc.net/v2/versions/loader/1.21.11/0.20.1/profile/json"
+        }
+      ],
+      "verification": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "sha256": "a7ac7c40ec136e5d7bd25bf653a104fbee7c476d4fc490b010bd3713d84503dc"
+  }
+}

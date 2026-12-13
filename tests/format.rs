@@ -397,3 +397,33 @@ fn version_scopes_need_schema_2_and_canonical_versions() {
     data["catalog"]["scoped"] = json!([{"id": "example.client.counter"}]);
     assert!(parse(&data).is_err());
 }
+
+#[test]
+fn data_directory_parts() {
+    let (v, l, o, tables) = mc_mappings::TABLES[0];
+    let d = Dataset::from_parts(mc_mappings::CATALOG, [(v, l, o, tables)]).unwrap();
+    assert_eq!(
+        d.configurations[0].profile_id.as_str(),
+        "mc1_21.lunar.fabric"
+    );
+    assert_eq!(d.profiles.len(), 1);
+    let bad_loader =
+        Dataset::from_parts(mc_mappings::CATALOG, [("1.21", "lunar", "quilt", tables)])
+            .unwrap_err()
+            .to_string();
+    assert!(
+        bad_loader.contains("1.21/lunar/quilt") && bad_loader.contains("unknown loader"),
+        "{bad_loader}"
+    );
+    let bad_json = Dataset::from_parts(mc_mappings::CATALOG, [(v, l, o, "{\"classes\": []}")])
+        .unwrap_err()
+        .to_string();
+    assert!(bad_json.contains("1.21/lunar/fabric"), "{bad_json}");
+    assert!(
+        Dataset::from_parts(
+            mc_mappings::CATALOG,
+            [("1.21.1", "standard", "none", tables)]
+        )
+        .is_err()
+    );
+}

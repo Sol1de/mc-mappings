@@ -249,8 +249,17 @@ fn lunar_profiles_are_detected_not_assumed() {
         let lunar = d.select(v, Launcher::Lunar, Loader::Fabric).unwrap();
         let standard = d.select(v, Launcher::Standard, Loader::Fabric).unwrap();
         assert_eq!(
-            lunar.profile.profile_id, standard.profile.profile_id,
-            "shared after verification"
+            (
+                &lunar.profile.classes,
+                &lunar.profile.fields,
+                &lunar.profile.methods
+            ),
+            (
+                &standard.profile.classes,
+                &standard.profile.fields,
+                &standard.profile.methods
+            ),
+            "identical after verification"
         );
         assert_ne!(
             lunar.configuration, standard.configuration,
@@ -456,4 +465,35 @@ fn legacy_profiles() {
             Err(ResolveError::AbsentInVersion { .. })
         ));
     }
+}
+
+#[test]
+fn every_data_directory_is_bundled() {
+    let data = std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("data");
+    let mut on_disk = Vec::new();
+    for v in std::fs::read_dir(&data)
+        .unwrap()
+        .flatten()
+        .filter(|e| e.path().is_dir())
+    {
+        for l in std::fs::read_dir(v.path()).unwrap().flatten() {
+            for o in std::fs::read_dir(l.path()).unwrap().flatten() {
+                assert!(o.path().join("mappings.json").is_file(), "{:?}", o.path());
+                assert!(o.path().join("provenance.json").is_file(), "{:?}", o.path());
+                on_disk.push(format!(
+                    "{}/{}/{}",
+                    v.file_name().to_string_lossy(),
+                    l.file_name().to_string_lossy(),
+                    o.file_name().to_string_lossy()
+                ));
+            }
+        }
+    }
+    let mut bundled: Vec<String> = mc_mappings::TABLES
+        .iter()
+        .map(|(v, l, o, _)| format!("{v}/{l}/{o}"))
+        .collect();
+    on_disk.sort();
+    bundled.sort();
+    assert_eq!(on_disk, bundled);
 }

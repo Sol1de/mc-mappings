@@ -11,7 +11,7 @@ cargo clippy --locked --all-targets -- -D warnings
 cargo test --locked
 cargo test --locked --release
 cargo run --locked --example audit > audit.json
-cargo package --locked --list      # data/minecraft-v1.json must be listed
+cargo package --locked --list      # data/catalog.json and every data/*/*/*/mappings.json must be listed
 ```
 
 The release automation has its own regression tests (no token, no network; HTTP and cargo are
@@ -55,7 +55,7 @@ missing tag is recovered. A failed publication creates no tag.
 
 The crate is MIT-licensed (`LICENSE`). The runtime names bundled in `data/` are published as-is,
 with the notice in the [README](../README.md#licence) (sources and their terms per configuration
-in `data/minecraft-v1.provenance.json`).
+in `data/<version>/<launcher>/<loader>/provenance.json`).
 
 The workflow uses a crates.io API token stored as the repository Actions secret
 `CARGO_REGISTRY_TOKEN`. The first publication needs the `publish-new` scope; afterwards replace the
