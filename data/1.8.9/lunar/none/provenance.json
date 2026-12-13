@@ -1,0 +1,94 @@
+{
+  "catalog_sha256": "18b67c4131a1add3ed77e17b332084903162295cdc4b2b46a169052e6339d5c6",
+  "data_version": 6,
+  "generator": "mc_mappings_generator 0.1.0",
+  "input": {
+    "configuration": {
+      "launcher": "lunar",
+      "loader": "lunar",
+      "minecraft_version": "1.8.9"
+    },
+    "file": "lunar-lunar.json",
+    "provenance": {
+      "coverage": {
+        "classes": 1.0,
+        "fields": 1.0,
+        "methods": 1.0
+      },
+      "generator": "mc_mappings_generator 0.1.0",
+      "runtime_detection": {
+        "classes": "mcp",
+        "lunar_classpath": [
+          "common-0.1.0-SNAPSHOT-all-nomappings.jar with checksum 1bfc6652",
+          "lunar-platform-mappings-v1_8.jar with checksum 3b7dc6c0",
+          "optifine-0.1.0-SNAPSHOT-all.jar with checksum 20951c53",
+          "genesis-0.1.0-SNAPSHOT-all.jar with checksum 5ca73dd7",
+          "legacy-0.1.0-SNAPSHOT-all-nomappings.jar with checksum 637ad7df",
+          "lunar-lang.jar with checksum 694be5de",
+          "lunar.jar with checksum e6a54974"
+        ],
+        "members": "mcp",
+        "method": "detected",
+        "verdict": {
+          "class_scores": {
+            "mcp": 1.0,
+            "official": 0.0132,
+            "srg": 1.0
+          },
+          "classes": "mcp",
+          "member_scores": {
+            "mcp": 1.0,
+            "official": 0.0542,
+            "srg": 0.1962
+          },
+          "members": "mcp",
+          "method": "detected",
+          "unmatched_classes": 0,
+          "unmatched_members": 0
+        }
+      },
+      "sources": [
+        {
+          "id": "mojang.version",
+          "license": "Mojang",
+          "sha256": "341af5f47a6b5bc137bfe681f4f3533e081041290aabbf9d7ebeae9881de768f",
+          "size": 18244,
+          "url": "https://piston-meta.mojang.com/v1/packages/d546f1707a3f2b7d034eece5ea2e311eda875787/1.8.9.json"
+        },
+        {
+          "id": "mojang.client",
+          "license": "Mojang (no redistribution)",
+          "sha256": "14f0d96d1a56fb4f5c3b2233d00699525893fe5ce3dcf181e7de59120595d298",
+          "size": 8461484,
+          "url": "https://launcher.mojang.com/v1/objects/3870888a6c3d349d3771a3e9d16c9bf5e076b908/client.jar"
+        },
+        {
+          "id": "mcp.srg",
+          "license": "MCP (no redistribution)",
+          "sha256": "ea6fdd37e68569a378fd149b0ab7cfede1de7fa3e794f4ed81f9018366fbdc51",
+          "size": 471509,
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp/1.8.9/mcp-1.8.9-srg.zip"
+        },
+        {
+          "id": "mcp.mcp_stable",
+          "license": "MCP (no redistribution)",
+          "sha256": "aeed0aaba9d159b7ce60a21e2dcc36adb249fade65ce2f76c730dd0ec7270763",
+          "size": 282686,
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_stable/22-1.8.9/mcp_stable-22-1.8.9.zip"
+        },
+        {
+          "id": "lunar.bake",
+          "license": "Lunar Client (no redistribution)",
+          "sha256": "49777ee36c2ae57452b314e2694cd1b19365aaea1b8d0c29746dfe9a22a72fac",
+          "size": 43555595,
+          "url": "lunar:offline/multiver/cache/72c13d03/efa3ffaa/bake.zip"
+        }
+      ],
+      "verification": {
+        "errors": 0,
+        "warnings": 1
+      }
+    },
+    "sha256": "0dca08b0d1668ea240298f441e020a262beffe312112c10b52e923f65041ac1d"
+  }
+}

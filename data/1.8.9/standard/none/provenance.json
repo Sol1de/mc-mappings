@@ -1,0 +1,62 @@
+{
+  "catalog_sha256": "18b67c4131a1add3ed77e17b332084903162295cdc4b2b46a169052e6339d5c6",
+  "data_version": 6,
+  "generator": "mc_mappings_generator 0.1.0",
+  "input": {
+    "configuration": {
+      "launcher": "official",
+      "loader": "vanilla",
+      "minecraft_version": "1.8.9"
+    },
+    "file": "official-vanilla.json",
+    "provenance": {
+      "coverage": {
+        "classes": 1.0,
+        "fields": 0.8434,
+        "methods": 0.9431
+      },
+      "generator": "mc_mappings_generator 0.1.0",
+      "runtime_detection": {
+        "classes": "official",
+        "evidence": "obfuscated client jar",
+        "members": "official",
+        "method": "derived"
+      },
+      "sources": [
+        {
+          "id": "mojang.version",
+          "license": "Mojang",
+          "sha256": "341af5f47a6b5bc137bfe681f4f3533e081041290aabbf9d7ebeae9881de768f",
+          "size": 18244,
+          "url": "https://piston-meta.mojang.com/v1/packages/d546f1707a3f2b7d034eece5ea2e311eda875787/1.8.9.json"
+        },
+        {
+          "id": "mojang.client",
+          "license": "Mojang (no redistribution)",
+          "sha256": "14f0d96d1a56fb4f5c3b2233d00699525893fe5ce3dcf181e7de59120595d298",
+          "size": 8461484,
+          "url": "https://launcher.mojang.com/v1/objects/3870888a6c3d349d3771a3e9d16c9bf5e076b908/client.jar"
+        },
+        {
+          "id": "mcp.srg",
+          "license": "MCP (no redistribution)",
+          "sha256": "ea6fdd37e68569a378fd149b0ab7cfede1de7fa3e794f4ed81f9018366fbdc51",
+          "size": 471509,
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp/1.8.9/mcp-1.8.9-srg.zip"
+        },
+        {
+          "id": "mcp.mcp_stable",
+          "license": "MCP (no redistribution)",
+          "sha256": "aeed0aaba9d159b7ce60a21e2dcc36adb249fade65ce2f76c730dd0ec7270763",
+          "size": 282686,
+          "url": "https://maven.minecraftforge.net/de/oceanlabs/mcp/mcp_stable/22-1.8.9/mcp_stable-22-1.8.9.zip"
+        }
+      ],
+      "verification": {
+        "errors": 0,
+        "warnings": 0
+      }
+    },
+    "sha256": "bab62f47b50f77e57eb73756b220cd27ce9181e76b3d0e34e073850601aec19e"
+  }
+}

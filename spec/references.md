@@ -26,7 +26,7 @@ For table preparation, the [Lunar Mapping Project](https://github.com/Lunar-Mapp
 ## Builds used for the v1 tables
 
 The bundled tables (`data_version` 1, 2026-11-10) were generated from these builds; their hashes
-and the runtime-namespace proofs are in `data/minecraft-v1.provenance.json`.
+and the runtime-namespace proofs are in `data/<version>/<launcher>/<loader>/provenance.json`.
 
 | Configuration | Builds |
 | --- | --- |
@@ -43,7 +43,7 @@ A Lunar update that changes these names is fixed by regenerating the tables and 
 
 ## Builds used for the 1.7.10, 1.8 and 1.8.9 tables
 
-Added in `data_version` 4; hashes and licences per input are in `data/minecraft-v1.provenance.json`.
+Added in `data_version` 4; hashes and licences per input are in `data/<version>/<launcher>/<loader>/provenance.json`.
 
 | Configuration | Builds |
 | --- | --- |

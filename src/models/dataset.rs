@@ -1,7 +1,10 @@
 use super::validation::{class_name, member_name, require, validate_type};
-use super::{Catalog, Configuration, Launcher, Loader, Profile, ValidationError};
-use crate::Type;
+use super::{
+    Catalog, Class, Configuration, Field, Launcher, Loader, Method, Profile, ValidationError,
+};
+use crate::{ProfileId, Type};
 use serde::Deserialize;
+use serde::de::{DeserializeOwned, Error as _};
 use std::num::NonZeroU64;
 
 /// The current schema. Schema 1 (no version-scoped symbols) is still read.
@@ -45,14 +48,83 @@ impl TryFrom<RawDataset> for Dataset {
 
 object_deserialize!(RawDataset);
 
+/// `catalog.json` of a data directory.
+#[derive(Deserialize)]
+#[serde(remote = "Self", deny_unknown_fields)]
+struct CatalogFile {
+    schema_version: u64,
+    data_version: NonZeroU64,
+    catalog: Catalog,
+}
+
+/// `<version>/<launcher>/<loader>/mappings.json` of a data directory.
+#[derive(Deserialize)]
+#[serde(remote = "Self", deny_unknown_fields)]
+struct TablesFile {
+    classes: Vec<Class>,
+    fields: Vec<Field>,
+    methods: Vec<Method>,
+}
+
+object_deserialize!(CatalogFile, TablesFile);
+
+/// Strict JSON: one value, no trailing data.
+fn parse<T: DeserializeOwned>(json: &str) -> Result<T, serde_json::Error> {
+    let mut deserializer = serde_json::Deserializer::from_str(json);
+    // TypeSeed bounds recursive types; the default JSON limit cannot fit 255 arrays.
+    deserializer.disable_recursion_limit();
+    let value = T::deserialize(&mut deserializer)?;
+    deserializer.end()?;
+    Ok(value)
+}
+
 impl Dataset {
     /// Parse strict JSON and validate local constraints, without auditing references.
     pub fn from_json(json: &str) -> Result<Self, serde_json::Error> {
-        let mut deserializer = serde_json::Deserializer::from_str(json);
-        // TypeSeed bounds recursive types; the default JSON limit cannot fit 255 arrays.
-        deserializer.disable_recursion_limit();
-        let dataset = Self::deserialize(&mut deserializer)?;
-        deserializer.end()?;
+        parse(json)
+    }
+
+    /// Parse a data directory (`catalog.json` and one `mappings.json` per configuration,
+    /// given with its Minecraft version, launcher and loader) and validate local constraints,
+    /// without auditing references. Each configuration gets its own profile,
+    /// `mc<version>.<launcher>.<loader>`.
+    pub fn from_parts<'a>(
+        catalog: &str,
+        tables: impl IntoIterator<Item = (&'a str, &'a str, &'a str, &'a str)>,
+    ) -> Result<Self, serde_json::Error> {
+        let header: CatalogFile = parse(catalog)?;
+        let mut configurations = Vec::new();
+        let mut profiles = Vec::new();
+        for (version, launcher, loader, json) in tables {
+            let at = |e: &dyn std::fmt::Display| {
+                serde_json::Error::custom(format!("{version}/{launcher}/{loader}: {e}"))
+            };
+            let tables: TablesFile = parse(json).map_err(|e| at(&e))?;
+            let profile_id: ProfileId =
+                format!("mc{}.{launcher}.{loader}", version.replace(['.', '-'], "_"))
+                    .parse()
+                    .map_err(|e| at(&e))?;
+            configurations.push(Configuration {
+                minecraft_version: version.to_owned(),
+                launcher: Launcher::try_from(launcher.to_owned()).map_err(|e| at(&e))?,
+                loader: Loader::try_from(loader.to_owned()).map_err(|e| at(&e))?,
+                profile_id: profile_id.clone(),
+            });
+            profiles.push(Profile {
+                profile_id,
+                classes: tables.classes,
+                fields: tables.fields,
+                methods: tables.methods,
+            });
+        }
+        let dataset = Self {
+            schema_version: header.schema_version,
+            data_version: header.data_version,
+            catalog: header.catalog,
+            configurations,
+            profiles,
+        };
+        dataset.validate().map_err(serde_json::Error::custom)?;
         Ok(dataset)
     }
 

@@ -17,7 +17,7 @@ assert_eq!((m.runtime_name, m.descriptor.as_str(), m.is_static), ("method_1551",
 
 ## Coverage
 
-`data/minecraft-v1.json` (`schema_version` 2, `data_version` 5) covers the
+The bundled tables (`schema_version` 2, `data_version` 6) cover the
 [catalog](spec/catalog.md) on every target configuration: 77 classes, 90 fields and 175 methods in
 1.21, 79 / 90 / 177 in 1.21.11, 59 / 97 / 106 in 1.8.9, 59 / 97 / 105 in 1.8 and 53 / 98 / 78 in
 1.7.10. A symbol missing from a version (some packet symbols between 1.21 and 1.21.11; in 1.7.10 to
@@ -35,8 +35,9 @@ declared for 1.7.10 to 1.8.9 only) resolves to `ResolveError::AbsentInVersion`.
 | 1.7.10, 1.8, 1.8.9 | standard | forge | SRG |
 | 1.8.9 | lunar | none | MCP |
 
-Configurations whose tables were verified identical share a profile (13 profiles for 17
-configurations); their identities stay separate. Any other version (`1.21.1`, `1.8.8`, snapshots,
+Each configuration has its own directory, `data/<version>/<launcher>/<loader>/`, with its
+`mappings.json` table and its `provenance.json`; the symbol list is `data/catalog.json`
+([layout](data/README.md)). Any other version (`1.21.1`, `1.8.8`, snapshots,
 release candidates), Fabric before 1.21, and Lunar/Forge, is an unsupported configuration.
 `1.21.0` is the only alias.
 Provenance, reference builds and licences: [data/README.md](data/README.md),
@@ -90,5 +91,5 @@ They are derived from the Mojang client and mappings (© Mojang/Microsoft), Fabr
 (CC0-1.0), MCP mappings (SRG and MCP names for 1.7.10 to 1.8.9, whose terms do not allow
 redistribution) and the Lunar Client class cache; Forge installers (LGPL-2.1-only) were only read
 to establish the Forge namespace. Per configuration, the sources and their terms are
-recorded in [`data/minecraft-v1.provenance.json`](data/minecraft-v1.provenance.json). This project
+recorded in its `data/<version>/<launcher>/<loader>/provenance.json`. This project
 is not affiliated with or endorsed by Mojang, Microsoft or Lunar Client.

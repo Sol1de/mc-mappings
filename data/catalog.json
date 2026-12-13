@@ -1,0 +1,2202 @@
+{
+  "schema_version": 2,
+  "data_version": 6,
+  "catalog": {
+    "classes": [
+      "minecraft.client",
+      "minecraft.blockable_event_loop",
+      "minecraft.user",
+      "minecraft.entity",
+      "minecraft.entity_type",
+      "minecraft.living_entity",
+      "minecraft.player",
+      "minecraft.local_player",
+      "minecraft.inventory",
+      "minecraft.item_stack",
+      "minecraft.item",
+      "minecraft.level",
+      "minecraft.client_level",
+      "minecraft.resource_key",
+      "minecraft.resource_location",
+      "minecraft.vec3",
+      "minecraft.multi_player_game_mode",
+      "minecraft.abstract_container_menu",
+      "minecraft.click_type",
+      "minecraft.aabb",
+      "minecraft.component",
+      "minecraft.equipment_slot",
+      "minecraft.food_data",
+      "minecraft.game_type",
+      "minecraft.abilities",
+      "minecraft.item_enchantments",
+      "minecraft.holder",
+      "minecraft.game_renderer",
+      "minecraft.hit_result",
+      "minecraft.hit_result_type",
+      "minecraft.block_hit_result",
+      "minecraft.block_pos",
+      "minecraft.direction",
+      "minecraft.entity_hit_result",
+      "minecraft.vec3i",
+      "minecraft.block_state",
+      "minecraft.block_state_base",
+      "minecraft.block_getter",
+      "minecraft.voxel_shape",
+      "minecraft.fluid_state",
+      "minecraft.block",
+      "minecraft.block_behaviour",
+      "minecraft.clip_context",
+      "minecraft.clip_context_block",
+      "minecraft.clip_context_fluid",
+      "minecraft.camera",
+      "minecraft.options",
+      "minecraft.option_instance",
+      "minecraft.screen",
+      "minecraft.chat_screen",
+      "minecraft.inventory_screen",
+      "minecraft.creative_mode_inventory_screen",
+      "minecraft.abstract_container_screen",
+      "minecraft.non_null_list",
+      "minecraft.slot",
+      "minecraft.mob_effect_instance",
+      "minecraft.attribute_map",
+      "minecraft.attribute_instance",
+      "minecraft.client_packet_listener",
+      "minecraft.player_info",
+      "minecraft.key_mapping",
+      "minecraft.input_constants_key",
+      "minecraft.input_constants_type",
+      "minecraft.window",
+      "minecraft.item_cooldowns",
+      "minecraft.delta_tracker_timer",
+      "minecraft.tick_rate_manager",
+      "minecraft.mouse_handler",
+      "minecraft.interaction_hand",
+      "minecraft.interaction_result",
+      "minecraft.client_common_packet_listener_impl",
+      "minecraft.packet",
+      "minecraft.set_entity_motion_packet",
+      "minecraft.teleport_entity_packet",
+      "minecraft.move_entity_packet",
+      "minecraft.vec_delta_codec",
+      "minecraft.move_player_packet",
+      "minecraft.position_move_rotation",
+      "minecraft.entity_position_sync_packet",
+      "minecraft.world_provider",
+      "minecraft.entity_list",
+      "minecraft.item_entity",
+      "minecraft.enchantment_helper",
+      "minecraft.enchantment",
+      "minecraft.potion",
+      "minecraft.material",
+      "minecraft.attribute"
+    ],
+    "fields": [
+      "minecraft.client.player",
+      "minecraft.client.level",
+      "minecraft.client.game_mode",
+      "minecraft.player.container_menu",
+      "minecraft.inventory.selected",
+      "minecraft.abstract_container_menu.container_id",
+      "minecraft.vec3.x",
+      "minecraft.vec3.y",
+      "minecraft.vec3.z",
+      "minecraft.click_type.pickup",
+      "minecraft.click_type.quick_move",
+      "minecraft.click_type.swap",
+      "minecraft.click_type.throw",
+      "minecraft.aabb.min_x",
+      "minecraft.aabb.min_y",
+      "minecraft.aabb.min_z",
+      "minecraft.aabb.max_x",
+      "minecraft.aabb.max_y",
+      "minecraft.aabb.max_z",
+      "minecraft.entity.xo",
+      "minecraft.entity.yo",
+      "minecraft.entity.zo",
+      "minecraft.living_entity.hurt_time",
+      "minecraft.entity.tick_count",
+      "minecraft.equipment_slot.mainhand",
+      "minecraft.equipment_slot.offhand",
+      "minecraft.equipment_slot.feet",
+      "minecraft.equipment_slot.legs",
+      "minecraft.equipment_slot.chest",
+      "minecraft.equipment_slot.head",
+      "minecraft.game_type.survival",
+      "minecraft.game_type.creative",
+      "minecraft.game_type.adventure",
+      "minecraft.game_type.spectator",
+      "minecraft.abilities.flying",
+      "minecraft.abilities.mayfly",
+      "minecraft.abilities.instabuild",
+      "minecraft.entity.y_rot",
+      "minecraft.entity.x_rot",
+      "minecraft.entity.y_rot_o",
+      "minecraft.entity.x_rot_o",
+      "minecraft.client.game_renderer",
+      "minecraft.client.hit_result",
+      "minecraft.hit_result_type.miss",
+      "minecraft.hit_result_type.block",
+      "minecraft.hit_result_type.entity",
+      "minecraft.clip_context_block.collider",
+      "minecraft.clip_context_block.outline",
+      "minecraft.clip_context_fluid.none",
+      "minecraft.clip_context_fluid.any",
+      "minecraft.client.options",
+      "minecraft.option_instance.value",
+      "minecraft.client.screen",
+      "minecraft.abstract_container_menu.slots",
+      "minecraft.attribute_map.attributes",
+      "minecraft.key_mapping.click_count",
+      "minecraft.key_mapping.key",
+      "minecraft.key_mapping.down",
+      "minecraft.input_constants_type.mouse",
+      "minecraft.options.key_attack",
+      "minecraft.options.key_use",
+      "minecraft.options.key_up",
+      "minecraft.options.key_down",
+      "minecraft.options.key_left",
+      "minecraft.options.key_right",
+      "minecraft.options.key_jump",
+      "minecraft.options.key_shift",
+      "minecraft.options.key_sprint",
+      "minecraft.options.key_drop",
+      "minecraft.options.key_swap_offhand",
+      "minecraft.options.key_hotbar_slots",
+      "minecraft.multi_player_game_mode.destroy_progress",
+      "minecraft.client.right_click_delay",
+      "minecraft.client.miss_time",
+      "minecraft.client.timer",
+      "minecraft.delta_tracker_timer.ms_per_tick",
+      "minecraft.client.mouse_handler",
+      "minecraft.mouse_handler.accumulated_dx",
+      "minecraft.mouse_handler.accumulated_dy",
+      "minecraft.interaction_hand.main_hand",
+      "minecraft.interaction_hand.off_hand",
+      "minecraft.move_player_packet.x",
+      "minecraft.move_player_packet.y",
+      "minecraft.move_player_packet.z",
+      "minecraft.move_player_packet.y_rot",
+      "minecraft.move_player_packet.x_rot",
+      "minecraft.move_player_packet.on_ground",
+      "minecraft.move_player_packet.has_pos",
+      "minecraft.move_player_packet.has_rot",
+      "minecraft.entity.fall_distance",
+      "minecraft.level.provider",
+      "minecraft.world_provider.dimension_id",
+      "minecraft.entity.pos_x",
+      "minecraft.entity.pos_y",
+      "minecraft.entity.pos_z",
+      "minecraft.entity.motion_x",
+      "minecraft.entity.motion_y",
+      "minecraft.entity.motion_z",
+      "minecraft.entity.on_ground_flag",
+      "minecraft.entity.is_dead",
+      "minecraft.entity.riding_entity",
+      "minecraft.entity.bounding_box",
+      "minecraft.item_stack.stack_size",
+      "minecraft.player.inventory",
+      "minecraft.player.capabilities",
+      "minecraft.multi_player_game_mode.current_game_type",
+      "minecraft.multi_player_game_mode.is_hitting_block",
+      "minecraft.hit_result.type_of_hit",
+      "minecraft.hit_result.hit_vec",
+      "minecraft.hit_result.entity_hit",
+      "minecraft.hit_result.side_hit",
+      "minecraft.hit_result.block_x",
+      "minecraft.hit_result.block_y",
+      "minecraft.hit_result.block_z",
+      "minecraft.potion.potion_types",
+      "minecraft.enchantment.enchantments_list",
+      "minecraft.material.air",
+      "minecraft.delta_tracker_timer.timer_speed",
+      "minecraft.options.mouse_sensitivity",
+      "minecraft.options.fov_setting",
+      "minecraft.options.gamma_setting"
+    ],
+    "methods": [
+      "minecraft.client.get_instance",
+      "minecraft.client.get_user",
+      "minecraft.client.tick",
+      "minecraft.blockable_event_loop.execute",
+      "minecraft.blockable_event_loop.is_same_thread",
+      "minecraft.user.get_name",
+      "minecraft.user.get_profile_id",
+      "minecraft.entity.get_id",
+      "minecraft.entity.get_uuid",
+      "minecraft.entity.get_type",
+      "minecraft.entity.get_x",
+      "minecraft.entity.get_y",
+      "minecraft.entity.get_z",
+      "minecraft.entity.get_y_rot",
+      "minecraft.entity.get_x_rot",
+      "minecraft.entity.set_y_rot",
+      "minecraft.entity.set_x_rot",
+      "minecraft.entity.get_delta_movement",
+      "minecraft.entity.set_delta_movement",
+      "minecraft.entity.is_alive",
+      "minecraft.entity.is_removed",
+      "minecraft.entity.on_ground",
+      "minecraft.entity_type.get_description_id",
+      "minecraft.living_entity.get_health",
+      "minecraft.living_entity.get_max_health",
+      "minecraft.player.get_inventory",
+      "minecraft.inventory.get_item",
+      "minecraft.inventory.get_container_size",
+      "minecraft.item_stack.is_empty",
+      "minecraft.item_stack.get_count",
+      "minecraft.item_stack.get_item",
+      "minecraft.item.get_description_id",
+      "minecraft.client_level.entities_for_rendering",
+      "minecraft.level.dimension",
+      "minecraft.resource_key.location",
+      "minecraft.multi_player_game_mode.handle_inventory_mouse_click",
+      "minecraft.entity.get_bounding_box",
+      "minecraft.entity.get_eye_height",
+      "minecraft.entity.is_shift_key_down",
+      "minecraft.entity.is_sprinting",
+      "minecraft.entity.is_swimming",
+      "minecraft.living_entity.is_fall_flying",
+      "minecraft.entity.is_invisible",
+      "minecraft.entity.is_currently_glowing",
+      "minecraft.entity.get_custom_name",
+      "minecraft.component.get_string",
+      "minecraft.player.get_game_profile",
+      "minecraft.living_entity.get_item_by_slot",
+      "minecraft.living_entity.get_absorption_amount",
+      "minecraft.entity.get_vehicle",
+      "minecraft.player.get_food_data",
+      "minecraft.food_data.get_food_level",
+      "minecraft.food_data.get_saturation_level",
+      "minecraft.living_entity.is_using_item",
+      "minecraft.living_entity.get_use_item_remaining_ticks",
+      "minecraft.multi_player_game_mode.get_player_mode",
+      "minecraft.player.get_abilities",
+      "minecraft.player.get_attack_strength_scale",
+      "minecraft.item_stack.get_damage_value",
+      "minecraft.item_stack.get_max_damage",
+      "minecraft.item_stack.get_enchantments",
+      "minecraft.item_enchantments.entry_set",
+      "minecraft.holder.get_registered_name",
+      "minecraft.living_entity.get_main_hand_item",
+      "minecraft.local_player.send_position",
+      "minecraft.game_renderer.pick",
+      "minecraft.hit_result.get_type",
+      "minecraft.hit_result.get_location",
+      "minecraft.block_hit_result.get_block_pos",
+      "minecraft.block_hit_result.get_direction",
+      "minecraft.block_hit_result.is_inside",
+      "minecraft.block_hit_result.new",
+      "minecraft.entity_hit_result.get_entity",
+      "minecraft.block_pos.new",
+      "minecraft.block_pos.get_x",
+      "minecraft.block_pos.get_y",
+      "minecraft.block_pos.get_z",
+      "minecraft.direction.get_3d_data_value",
+      "minecraft.direction.from_3d_data_value",
+      "minecraft.level.get_block_state",
+      "minecraft.block_state.is_air",
+      "minecraft.block_state.can_be_replaced",
+      "minecraft.block_state.get_collision_shape",
+      "minecraft.block_state.get_fluid_state",
+      "minecraft.block_state.get_block",
+      "minecraft.fluid_state.is_empty",
+      "minecraft.voxel_shape.is_empty",
+      "minecraft.block.get_description_id",
+      "minecraft.level.clip",
+      "minecraft.clip_context.new",
+      "minecraft.vec3.new",
+      "minecraft.game_renderer.get_main_camera",
+      "minecraft.camera.get_position",
+      "minecraft.camera.get_y_rot",
+      "minecraft.camera.get_x_rot",
+      "minecraft.camera.is_detached",
+      "minecraft.options.fov",
+      "minecraft.options.gamma",
+      "minecraft.options.sensitivity",
+      "minecraft.option_instance.get",
+      "minecraft.abstract_container_menu.get_carried",
+      "minecraft.slot.get_item",
+      "minecraft.living_entity.get_active_effects",
+      "minecraft.mob_effect_instance.get_effect",
+      "minecraft.mob_effect_instance.get_amplifier",
+      "minecraft.mob_effect_instance.get_duration",
+      "minecraft.living_entity.get_attributes",
+      "minecraft.attribute_instance.get_attribute",
+      "minecraft.attribute_instance.get_base_value",
+      "minecraft.attribute_instance.get_value",
+      "minecraft.attribute_instance.set_base_value",
+      "minecraft.client.get_connection",
+      "minecraft.client_packet_listener.get_online_players",
+      "minecraft.player_info.get_profile",
+      "minecraft.player_info.get_latency",
+      "minecraft.player_info.get_game_mode",
+      "minecraft.player_info.get_tab_list_display_name",
+      "minecraft.key_mapping.is_down",
+      "minecraft.key_mapping.set_down",
+      "minecraft.input_constants_key.get_value",
+      "minecraft.input_constants_key.get_type",
+      "minecraft.client.get_window",
+      "minecraft.window.get_window",
+      "minecraft.player.get_cooldowns",
+      "minecraft.multi_player_game_mode.is_destroying",
+      "minecraft.client_level.tick_rate_manager",
+      "minecraft.tick_rate_manager.tickrate",
+      "minecraft.tick_rate_manager.set_tick_rate",
+      "minecraft.mouse_handler.turn_player",
+      "minecraft.local_player.set_sprinting",
+      "minecraft.client_level.get_entity",
+      "minecraft.multi_player_game_mode.attack",
+      "minecraft.multi_player_game_mode.use_item",
+      "minecraft.multi_player_game_mode.use_item_on",
+      "minecraft.multi_player_game_mode.release_using_item",
+      "minecraft.multi_player_game_mode.interact",
+      "minecraft.multi_player_game_mode.start_destroy_block",
+      "minecraft.multi_player_game_mode.continue_destroy_block",
+      "minecraft.multi_player_game_mode.stop_destroy_block",
+      "minecraft.living_entity.swing",
+      "minecraft.local_player.drop",
+      "minecraft.entity.set_pos",
+      "minecraft.entity.set_on_ground",
+      "minecraft.client_packet_listener.send_chat",
+      "minecraft.client_packet_listener.send_command",
+      "minecraft.local_player.respawn",
+      "minecraft.client_packet_listener.send",
+      "minecraft.client_packet_listener.handle_set_entity_motion",
+      "minecraft.client_packet_listener.handle_teleport_entity",
+      "minecraft.client_packet_listener.handle_move_entity",
+      "minecraft.set_entity_motion_packet.get_id",
+      "minecraft.set_entity_motion_packet.new",
+      "minecraft.teleport_entity_packet.get_id",
+      "minecraft.teleport_entity_packet.is_on_ground",
+      "minecraft.move_entity_packet.get_entity",
+      "minecraft.move_entity_packet.get_xa",
+      "minecraft.move_entity_packet.get_ya",
+      "minecraft.move_entity_packet.get_za",
+      "minecraft.move_entity_packet.has_position",
+      "minecraft.move_entity_packet.has_rotation",
+      "minecraft.move_entity_packet.is_on_ground",
+      "minecraft.entity.get_position_codec",
+      "minecraft.vec_delta_codec.decode",
+      "minecraft.game_renderer.get_fov",
+      "minecraft.item_cooldowns.get_cooldown_percent",
+      "minecraft.move_entity_packet.get_y_rot",
+      "minecraft.move_entity_packet.get_x_rot",
+      "minecraft.set_entity_motion_packet.get_xa",
+      "minecraft.set_entity_motion_packet.get_ya",
+      "minecraft.set_entity_motion_packet.get_za",
+      "minecraft.teleport_entity_packet.get_x",
+      "minecraft.teleport_entity_packet.get_y",
+      "minecraft.teleport_entity_packet.get_z",
+      "minecraft.teleport_entity_packet.get_y_rot",
+      "minecraft.teleport_entity_packet.get_x_rot",
+      "minecraft.set_entity_motion_packet.get_movement",
+      "minecraft.teleport_entity_packet.change",
+      "minecraft.teleport_entity_packet.relatives",
+      "minecraft.position_move_rotation.position",
+      "minecraft.position_move_rotation.y_rot",
+      "minecraft.position_move_rotation.x_rot",
+      "minecraft.entity_position_sync_packet.id",
+      "minecraft.entity_position_sync_packet.values",
+      "minecraft.entity_position_sync_packet.on_ground",
+      "minecraft.client_packet_listener.handle_entity_position_sync",
+      "minecraft.entity_list.get_entity_string",
+      "minecraft.enchantment_helper.get_enchantments",
+      "minecraft.enchantment.get_name",
+      "minecraft.potion.get_name",
+      "minecraft.player.is_using_item",
+      "minecraft.player.get_item_in_use_count",
+      "minecraft.inventory.get_item_stack",
+      "minecraft.local_player.drop_one_item",
+      "minecraft.local_player.send_chat_message",
+      "minecraft.hit_result.get_block_pos",
+      "minecraft.level.get_block",
+      "minecraft.level.ray_trace_blocks",
+      "minecraft.block.get_material",
+      "minecraft.block.is_replaceable",
+      "minecraft.block.get_collision_bounding_box",
+      "minecraft.block.get_collision_bounding_box_from_pool",
+      "minecraft.material.is_liquid",
+      "minecraft.material.is_replaceable",
+      "minecraft.user.get_player_id",
+      "minecraft.attribute.get_attribute_unlocalized_name"
+    ],
+    "scoped": [
+      {
+        "id": "minecraft.blockable_event_loop",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.resource_key",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.click_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_enchantments",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.holder",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_hit_result",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_pos",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_hit_result",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.vec3i",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state_base",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.voxel_shape",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.fluid_state",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_behaviour",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_block",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_fluid",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.camera",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.option_instance",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.non_null_list",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player_info",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.input_constants_key",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.input_constants_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.window",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_cooldowns",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.tick_rate_manager",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.interaction_hand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.interaction_result",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_common_packet_listener_impl",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.vec_delta_codec",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.position_move_rotation",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_position_sync_packet",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.world_provider",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity_list",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.item_entity",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.enchantment_helper",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.enchantment",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.potion",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.material",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.attribute",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.click_type.pickup",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.click_type.quick_move",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.click_type.swap",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.click_type.throw",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.mainhand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.offhand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.feet",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.legs",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.chest",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.equipment_slot.head",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.game_type.spectator",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_block.collider",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_block.outline",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_fluid.none",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context_fluid.any",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.option_instance.value",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.input_constants_type.mouse",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.options.key_swap_offhand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.delta_tracker_timer.ms_per_tick",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.interaction_hand.main_hand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.interaction_hand.off_hand",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_player_packet.on_ground",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_player_packet.has_pos",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.level.provider",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.world_provider.dimension_id",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.pos_x",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.pos_y",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.pos_z",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.motion_x",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.motion_y",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.motion_z",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.on_ground_flag",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.is_dead",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.riding_entity",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.entity.bounding_box",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.item_stack.stack_size",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.player.inventory",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.player.capabilities",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.current_game_type",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.is_hitting_block",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.type_of_hit",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.hit_vec",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.entity_hit",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.side_hit",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.block_x",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.block_y",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.block_z",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.potion.potion_types",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.enchantment.enchantments_list",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.material.air",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.delta_tracker_timer.timer_speed",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.options.mouse_sensitivity",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.options.fov_setting",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.options.gamma_setting",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.blockable_event_loop.execute",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.blockable_event_loop.is_same_thread",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.user.get_profile_id",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_x",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_y",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_z",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_y_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_x_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.set_y_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.set_x_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_delta_movement",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.is_removed",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.on_ground",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_type.get_description_id",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player.get_inventory",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_stack.is_empty",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_stack.get_count",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.level.dimension",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.resource_key.location",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_bounding_box",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.is_swimming",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.living_entity.is_fall_flying",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.is_currently_glowing",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_custom_name",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_vehicle",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.living_entity.is_using_item",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.living_entity.get_use_item_remaining_ticks",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.get_player_mode",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player.get_abilities",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player.get_attack_strength_scale",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_stack.get_enchantments",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_enchantments.entry_set",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.holder.get_registered_name",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.get_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.get_location",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_hit_result.get_block_pos",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_hit_result.get_direction",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_hit_result.is_inside",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_hit_result.new",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_hit_result.get_entity",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_pos.new",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_pos.get_x",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_pos.get_y",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_pos.get_z",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.direction.get_3d_data_value",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.level.get_block_state",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state.is_air",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state.can_be_replaced",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state.get_collision_shape",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state.get_fluid_state",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.block_state.get_block",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.fluid_state.is_empty",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.voxel_shape.is_empty",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.level.clip",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.clip_context.new",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.game_renderer.get_main_camera",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.camera.get_position",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.camera.get_y_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.camera.get_x_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.camera.is_detached",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.options.fov",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.options.gamma",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.options.sensitivity",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.option_instance.get",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.abstract_container_menu.get_carried",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_packet_listener.get_online_players",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player_info.get_profile",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player_info.get_latency",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player_info.get_game_mode",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player_info.get_tab_list_display_name",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.key_mapping.set_down",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.input_constants_key.get_value",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.input_constants_key.get_type",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client.get_window",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.window.get_window",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.player.get_cooldowns",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.is_destroying",
+        "minecraft_versions": [
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_level.tick_rate_manager",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.tick_rate_manager.tickrate",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.tick_rate_manager.set_tick_rate",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.mouse_handler.turn_player",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.local_player.set_sprinting",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.use_item_on",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.start_destroy_block",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.multi_player_game_mode.continue_destroy_block",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.local_player.drop",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.set_on_ground",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_packet_listener.send_chat",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_packet_listener.send_command",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.get_id",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.new",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_id",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.is_on_ground",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_entity",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_xa",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_ya",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_za",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.has_position",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.has_rotation",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.is_on_ground",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9",
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity.get_position_codec",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.vec_delta_codec.decode",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.item_cooldowns.get_cooldown_percent",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_y_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.move_entity_packet.get_x_rot",
+        "minecraft_versions": [
+          "1.21",
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.get_xa",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.get_ya",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.get_za",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_x",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_y",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_z",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_y_rot",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.get_x_rot",
+        "minecraft_versions": [
+          "1.21"
+        ]
+      },
+      {
+        "id": "minecraft.set_entity_motion_packet.get_movement",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.change",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.teleport_entity_packet.relatives",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.position_move_rotation.position",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.position_move_rotation.y_rot",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.position_move_rotation.x_rot",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_position_sync_packet.id",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_position_sync_packet.values",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_position_sync_packet.on_ground",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.client_packet_listener.handle_entity_position_sync",
+        "minecraft_versions": [
+          "1.21.11"
+        ]
+      },
+      {
+        "id": "minecraft.entity_list.get_entity_string",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.enchantment_helper.get_enchantments",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.enchantment.get_name",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.potion.get_name",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.player.is_using_item",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.player.get_item_in_use_count",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.inventory.get_item_stack",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.local_player.drop_one_item",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.local_player.send_chat_message",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.hit_result.get_block_pos",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.level.get_block",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.level.ray_trace_blocks",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.block.get_material",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.block.is_replaceable",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.block.get_collision_bounding_box",
+        "minecraft_versions": [
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.block.get_collision_bounding_box_from_pool",
+        "minecraft_versions": [
+          "1.7.10"
+        ]
+      },
+      {
+        "id": "minecraft.material.is_liquid",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.material.is_replaceable",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.user.get_player_id",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      },
+      {
+        "id": "minecraft.attribute.get_attribute_unlocalized_name",
+        "minecraft_versions": [
+          "1.7.10",
+          "1.8",
+          "1.8.9"
+        ]
+      }
+    ]
+  }
+}

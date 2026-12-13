@@ -1,6 +1,6 @@
 # Minecraft v1 symbol catalog
 
-`data_version` 5 of the [bundled tables](../data/README.md) declares the symbols below: those
+`data_version` 6 of the [bundled tables](../data/README.md) declares the symbols below: those
 required by the mc-bridge API v1 catalog (`mc_bridge/spec/api-v1.md`, appendix), operation by
 operation. Every [target configuration](configurations.md) resolves all the symbols of its
 Minecraft version; no configuration has partial support.

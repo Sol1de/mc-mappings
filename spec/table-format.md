@@ -6,7 +6,7 @@ Runtime names and descriptor constraints refer to the [Java 21 JVM specification
 
 ## Dataset structure
 
-One UTF-8 JSON document contains the catalog, registry, and profiles. Their separation is logical; no file loader, include mechanism, or generated binary representation is specified here.
+One UTF-8 JSON document contains the catalog, registry, and profiles (`Dataset::from_json`). A dataset can also be stored as a [data directory](#data-directory).
 
 All fields shown below are required, except `catalog.scoped`. Objects reject unknown fields and duplicate keys. Arrays may be empty unless a rule below requires entries. Values must have the declared JSON type; do not coerce strings, numbers, or booleans.
 
@@ -121,3 +121,19 @@ Changing both methods to the same owner, runtime name, parameters, and return ty
 To state that `example.client.find_by_index` exists in 1.21 only, the catalog gains `"scoped": [{"id": "example.client.find_by_index", "minecraft_versions": ["1.21"]}]`. A profile used by a 1.21.11 configuration then has no record for it, and resolving it there reports that the symbol is absent in that version.
 
 The example deliberately omits the other target configurations. Production data must cover all configurations and symbols required for the support it announces; an illustrative registry is not evidence of coverage.
+
+## Data directory
+
+The bundled tables (`data/`) and the `mc_mappings_generator` output store one dataset as files
+(`Dataset::from_parts`):
+
+- `catalog.json`: an object with `schema_version`, `data_version` and `catalog`, as above;
+- `<minecraft_version>/<launcher>/<loader>/mappings.json`, one per configuration: an object with
+  the `classes`, `fields` and `methods` of its profile, as above;
+- `<minecraft_version>/<launcher>/<loader>/provenance.json`: generator, `data_version`, catalog
+  SHA-256 and the configuration's input (file, SHA-256, upstream sources, licences, runtime
+  namespace proof). It is not read by the crate.
+
+The path gives the configuration; its profile is `mc<version>.<launcher>.<loader>` (`.` and `-`
+of the version replaced by `_`), so every configuration has its own profile, even when two
+tables are identical. The same rules apply as for a single document.
